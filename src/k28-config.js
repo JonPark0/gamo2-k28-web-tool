@@ -69,6 +69,63 @@ export const LED_MODES = Object.freeze([
 ]);
 
 /**
+ * Logical key/button actions (0..26) decoded from SS141_HOST_V40.bin switch table @ 0x5060.
+ */
+export const LOGICAL_KEYS = Object.freeze([
+  { id: 0, short: 'OFF', name: '비활성 (Unmapped)', category: 'none' },
+  // D-Pad
+  { id: 1, short: '↑', name: 'D-Pad Up (↑)', category: 'dpad' },
+  { id: 2, short: '←', name: 'D-Pad Left (←)', category: 'dpad' },
+  { id: 3, short: '→', name: 'D-Pad Right (→)', category: 'dpad' },
+  { id: 4, short: '↓', name: 'D-Pad Down (↓)', category: 'dpad' },
+  // Face buttons
+  { id: 5, short: '× / B', name: 'Cross / B (×)', category: 'face' },
+  { id: 6, short: '○ / A', name: 'Circle / A (○)', category: 'face' },
+  { id: 7, short: '△ / X', name: 'Triangle / X (△)', category: 'face' },
+  { id: 8, short: '□ / Y', name: 'Square / Y (□)', category: 'face' },
+  // Shoulders & Triggers
+  { id: 9, short: 'L1', name: 'L1 / LB', category: 'shoulder' },
+  { id: 10, short: 'R1', name: 'R1 / RB', category: 'shoulder' },
+  { id: 11, short: 'L2', name: 'L2 / LT', category: 'shoulder' },
+  { id: 12, short: 'R2', name: 'R2 / RT', category: 'shoulder' },
+  { id: 13, short: 'L3', name: 'L3 (LS Click)', category: 'shoulder' },
+  { id: 14, short: 'R3', name: 'R3 (RS Click)', category: 'shoulder' },
+  // System buttons
+  { id: 15, short: 'SHARE', name: 'Share / Select (−)', category: 'system' },
+  { id: 16, short: 'TOUCH', name: 'Touchpad / Capture', category: 'system' },
+  { id: 17, short: 'OPT', name: 'Options / Start (+)', category: 'system' },
+  { id: 18, short: 'HOME', name: 'PS / Home / Guide', category: 'system' },
+  // Analog Sticks
+  { id: 19, short: 'LS ←', name: 'L-Stick Left', category: 'stick' },
+  { id: 20, short: 'LS →', name: 'L-Stick Right', category: 'stick' },
+  { id: 21, short: 'RS ←', name: 'R-Stick Left', category: 'stick' },
+  { id: 22, short: 'RS →', name: 'R-Stick Right', category: 'stick' },
+  { id: 23, short: 'LS ↑', name: 'L-Stick Up', category: 'stick' },
+  { id: 24, short: 'LS ↓', name: 'L-Stick Down', category: 'stick' },
+  { id: 25, short: 'RS ↑', name: 'R-Stick Up', category: 'stick' },
+  { id: 26, short: 'RS ↓', name: 'R-Stick Down', category: 'stick' },
+]);
+
+/**
+ * Physical 28-key Gamo2 K28 layout (4 rows × 8u grid).
+ * B41 and B44 are fixed hardware FN/system keys (index: null).
+ * The remaining 26 keys map to profile indices 0..25.
+ */
+export const K28_PHYSICAL_LAYOUT = Object.freeze([
+  // Row 4 (Top): 1u + 3u + 3u + 1u = 8u
+  { code: 'B41', row: 4, span: 1, index: null, fixedLabel: 'FN-L' },
+  { code: 'B42', row: 4, span: 3, index: 0 },
+  { code: 'B43', row: 4, span: 3, index: 1 },
+  { code: 'B44', row: 4, span: 1, index: null, fixedLabel: 'FN-R' },
+  // Row 3: 8 × 1u
+  ...Array.from({ length: 8 }, (_, i) => ({ code: `B3${i + 1}`, row: 3, span: 1, index: 2 + i })),
+  // Row 2: 8 × 1u
+  ...Array.from({ length: 8 }, (_, i) => ({ code: `B2${i + 1}`, row: 2, span: 1, index: 10 + i })),
+  // Row 1 (Bottom): 8 × 1u
+  ...Array.from({ length: 8 }, (_, i) => ({ code: `B1${i + 1}`, row: 1, span: 1, index: 18 + i })),
+]);
+
+/**
  * Create a default K28 configuration (1:1 identity keymap across all 12 profiles).
  */
 export function createDefaultConfig() {

@@ -192,25 +192,37 @@
           <div class="card">
             <div class="card-header-row">
               <div>
-                <h2>커스텀 키 할당 (12개 프로필 × 26키)</h2>
-                <p class="muted">물리 키(P01~P26)를 클릭해 논리 키 번호(0=비활성, 1~26)를 지정하세요.</p>
+                <h2>Gamo2 K28 실물 키맵 편집기 (12개 프로필)</h2>
+                <p class="muted">
+                  키캡을 클릭해 선택한 뒤, 아래 버튼 팔레트에서 할당할 기능을 클릭하세요. (<code>B41</code>/<code>B44</code>는 하드웨어 FN 고정키)
+                </p>
               </div>
               <div class="profile-controls">
                 <select id="sel-profile"></select>
-                <button id="btn-reset-profile" class="btn btn-ghost btn-sm">현재 프로필 1:1 초기화</button>
+                <button id="btn-reset-profile" class="btn btn-ghost btn-sm">현재 프로필 초기화</button>
               </div>
             </div>
 
-            <div class="k28-board" id="k28-board"></div>
+            <div class="k28-chassis">
+              <div class="k28-chassis-bar">
+                <span class="k28-chassis-logo">GAMO2 K28</span>
+                <span class="k28-chassis-indicator" id="chassis-mode-badge">PC Keyboard</span>
+              </div>
+              <div class="k28-board" id="k28-board"></div>
+            </div>
 
             <div class="key-editor" id="key-editor">
-              <div class="key-editor-info">
-                선택된 물리 키: <strong id="selected-key-label">P01</strong>
+              <div class="key-editor-header">
+                <div class="key-editor-info">
+                  선택된 키: <strong id="selected-key-label">B42</strong>
+                  <span class="muted" id="selected-key-current"></span>
+                </div>
+                <label class="checkbox-inline">
+                  <input type="checkbox" id="chk-auto-next" checked />
+                  <span>할당 후 다음 키 자동 선택</span>
+                </label>
               </div>
-              <div class="key-editor-controls">
-                <label for="sel-logical-key">할당할 논리 키 (0~26):</label>
-                <select id="sel-logical-key"></select>
-              </div>
+              <div class="key-palette" id="key-palette"></div>
             </div>
           </div>
         </div>

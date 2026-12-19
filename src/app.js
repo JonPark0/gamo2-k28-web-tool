@@ -5,8 +5,10 @@ import {
 } from './isp-protocol.js';
 import {
   CONFIG_PAGE_ADDR,
+  K28_PHYSICAL_LAYOUT,
   KEYS_PER_PROFILE,
   LED_MODES,
+  LOGICAL_KEYS,
   PROFILE_COUNT,
   USB_MODES,
   createDefaultConfig,
@@ -287,18 +289,55 @@ function populateSelectOptions() {
     profSel.appendChild(opt);
   }
 
-  // Logical Key 0..26
-  const keySel = $('sel-logical-key');
-  keySel.innerHTML = '';
-  const unmappedOpt = document.createElement('option');
-  unmappedOpt.value = '0';
-  unmappedOpt.textContent = '0 — 비활성 (Unmapped)';
-  keySel.appendChild(unmappedOpt);
-  for (let k = 1; k <= KEYS_PER_PROFILE; k++) {
-    const opt = document.createElement('option');
-    opt.value = String(k);
-    opt.textContent = `${String(k).padStart(2, '0')} — 논리 키 #${k}`;
-    keySel.appendChild(opt);
+  // Categorized visual button palette
+  renderKeyPalette();
+}
+
+const PALETTE_GROUPS = [
+  { category: 'dpad', label: '방향키 (D-Pad)' },
+  { category: 'face', label: '액션 버튼' },
+  { category: 'shoulder', label: '숄더 / 트리거' },
+  { category: 'system', label: '시스템 버튼' },
+  { category: 'stick', label: '아날로그 스틱' },
+  { category: 'none', label: '기타' },
+];
+
+function getLogicalKey(id) {
+  return LOGICAL_KEYS[id] || LOGICAL_KEYS[0];
+}
+
+function renderKeyPalette() {
+  const container = $('key-palette');
+  container.innerHTML = '';
+  const currentVal = state.config.profiles[state.activeProfile][state.selectedKeyIndex];
+
+  for (const grp of PALETTE_GROUPS) {
+    const row = document.createElement('div');
+    row.className = 'palette-group';
+
+    const title = document.createElement('span');
+    title.className = 'palette-group-label';
+    title.textContent = grp.label;
+    row.appendChild(title);
+
+    for (const item of LOGICAL_KEYS.filter((k) => k.category === grp.category)) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = `palette-btn cat-${item.category}`;
+      if (item.id === currentVal) btn.classList.add('active');
+      btn.title = `#${item.id} ${item.name}`;
+      btn.textContent = item.id === 0 ? 'OFF (비활성)' : `${item.short}`;
+
+      btn.addEventListener('click', () => {
+        state.config.profiles[state.activeProfile][state.selectedKeyIndex] = item.id;
+        if ($('chk-auto-next').checked) {
+          state.selectedKeyIndex = (state.selectedKeyIndex + 1) % KEYS_PER_PROFILE;
+        }
+        renderKeyBoard();
+      });
+      row.appendChild(btn);
+    }
+    container.appendChild(row);
   }
 }
 
@@ -307,6 +346,7 @@ function renderConfigUi() {
   $('sel-usb-mode').value = String(cfg.usbMode);
   const modeInfo = USB_MODES.find((m) => m.id === cfg.usbMode);
   $('usb-mode-vidpid').textContent = modeInfo ? `USB VID:PID = ${modeInfo.vidPid}` : '';
+  $('chassis-mode-badge').textContent = modeInfo ? modeInfo.group : `Mode ${cfg.usbMode}`;
 
   $('sel-led-mode').value = String(cfg.ledMode);
   $('inp-led-param').value = String(cfg.ledParam);
@@ -321,28 +361,49 @@ function renderKeyBoard() {
   board.innerHTML = '';
   const prof = state.config.profiles[state.activeProfile];
 
-  for (let i = 0; i < KEYS_PER_PROFILE; i++) {
-    const val = prof[i];
+  for (const keyDef of K28_PHYSICAL_LAYOUT) {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'keycap';
-    if (i === state.selectedKeyIndex) btn.classList.add('selected');
-    if (val === 0) btn.classList.add('unmapped');
-    else if (val !== i + 1) btn.classList.add('remapped');
+    if (keyDef.span === 3) btn.classList.add('span-3');
 
-    btn.innerHTML =
-      `<span class="key-phys">P${String(i + 1).padStart(2, '0')}</span>` +
-      `<span class="key-val">${val === 0 ? 'OFF' : `K${String(val).padStart(2, '0')}`}</span>`;
+    if (keyDef.index === null) {
+      btn.classList.add('fixed-fn');
+      btn.disabled = true;
+      btn.title = `${keyDef.code} (하드웨어 고정 FN 키 — 변경 불가)`;
+      btn.innerHTML =
+        `<span class="key-phys">${keyDef.code}</span>` +
+        `<span class="key-val">${keyDef.fixedLabel}</span>` +
+        `<span class="key-sub">고정</span>`;
+    } else {
+      const val = prof[keyDef.index];
+      const logical = getLogicalKey(val);
+      btn.classList.add(`cat-${logical.category}`);
+      if (keyDef.index === state.selectedKeyIndex) btn.classList.add('selected');
+      if (val === 0) btn.classList.add('unmapped');
+      btn.title = `${keyDef.code} (슬롯 #${keyDef.index + 1}) → ${logical.name}`;
 
-    btn.addEventListener('click', () => {
-      state.selectedKeyIndex = i;
-      renderKeyBoard();
-    });
+      btn.innerHTML =
+        `<span class="key-phys">${keyDef.code}</span>` +
+        `<span class="key-val">${logical.short}</span>` +
+        `<span class="key-sub">#${val}</span>`;
+
+      btn.addEventListener('click', () => {
+        state.selectedKeyIndex = keyDef.index;
+        renderKeyBoard();
+      });
+    }
     board.appendChild(btn);
   }
 
-  $('selected-key-label').textContent = `P${String(state.selectedKeyIndex + 1).padStart(2, '0')}`;
-  $('sel-logical-key').value = String(prof[state.selectedKeyIndex]);
+  const selectedDef = K28_PHYSICAL_LAYOUT.find((k) => k.index === state.selectedKeyIndex);
+  const currentLogical = getLogicalKey(prof[state.selectedKeyIndex]);
+  $('selected-key-label').textContent = selectedDef
+    ? `${selectedDef.code} (슬롯 #${state.selectedKeyIndex + 1})`
+    : `P${state.selectedKeyIndex + 1}`;
+  $('selected-key-current').textContent = `→ 현재: ${currentLogical.name} (#${currentLogical.id})`;
+
+  renderKeyPalette();
 }
 
 function downloadBlob(blob, filename) {
@@ -422,10 +483,6 @@ function bindEvents() {
   $('sel-profile').addEventListener('change', (e) => {
     state.activeProfile = Number(e.target.value);
     state.selectedKeyIndex = 0;
-    renderKeyBoard();
-  });
-  $('sel-logical-key').addEventListener('change', (e) => {
-    state.config.profiles[state.activeProfile][state.selectedKeyIndex] = Number(e.target.value);
     renderKeyBoard();
   });
   $('btn-reset-profile').addEventListener('click', () => {
