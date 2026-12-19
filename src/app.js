@@ -361,11 +361,24 @@ function renderKeyBoard() {
   board.innerHTML = '';
   const prof = state.config.profiles[state.activeProfile];
 
+  const selectedDef = K28_PHYSICAL_LAYOUT.find((k) => k.index === state.selectedKeyIndex);
+  const currentLogical = getLogicalKey(prof[state.selectedKeyIndex]);
+
+  // Center 4u × 3-row LED Dot-Matrix Display (exact Gamo2 K28 layout)
+  const ledScreen = document.createElement('div');
+  ledScreen.className = 'k28-led-screen';
+  ledScreen.innerHTML =
+    `<div class="led-screen-top">PROFILE #${state.activeProfile + 1} · ${selectedDef ? selectedDef.code : ''}</div>` +
+    `<div class="led-screen-main">${currentLogical.short}</div>` +
+    `<div class="led-screen-sub">${currentLogical.name}</div>`;
+  board.appendChild(ledScreen);
+
   for (const keyDef of K28_PHYSICAL_LAYOUT) {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'keycap';
-    if (keyDef.span === 3) btn.classList.add('span-3');
+    btn.style.gridColumn = `${keyDef.col} / span ${keyDef.span}`;
+    btn.style.gridRow = String(keyDef.row);
 
     if (keyDef.index === null) {
       btn.classList.add('fixed-fn');
@@ -373,8 +386,7 @@ function renderKeyBoard() {
       btn.title = `${keyDef.code} (하드웨어 고정 FN 키 — 변경 불가)`;
       btn.innerHTML =
         `<span class="key-phys">${keyDef.code}</span>` +
-        `<span class="key-val">${keyDef.fixedLabel}</span>` +
-        `<span class="key-sub">고정</span>`;
+        `<span class="key-val">${keyDef.fixedLabel}</span>`;
     } else {
       const val = prof[keyDef.index];
       const logical = getLogicalKey(val);
@@ -385,8 +397,7 @@ function renderKeyBoard() {
 
       btn.innerHTML =
         `<span class="key-phys">${keyDef.code}</span>` +
-        `<span class="key-val">${logical.short}</span>` +
-        `<span class="key-sub">#${val}</span>`;
+        `<span class="key-val">${logical.short}</span>`;
 
       btn.addEventListener('click', () => {
         state.selectedKeyIndex = keyDef.index;
@@ -396,8 +407,6 @@ function renderKeyBoard() {
     board.appendChild(btn);
   }
 
-  const selectedDef = K28_PHYSICAL_LAYOUT.find((k) => k.index === state.selectedKeyIndex);
-  const currentLogical = getLogicalKey(prof[state.selectedKeyIndex]);
   $('selected-key-label').textContent = selectedDef
     ? `${selectedDef.code} (슬롯 #${state.selectedKeyIndex + 1})`
     : `P${state.selectedKeyIndex + 1}`;

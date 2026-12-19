@@ -69,60 +69,85 @@ export const LED_MODES = Object.freeze([
 ]);
 
 /**
- * Logical key/button actions (0..26) decoded from SS141_HOST_V40.bin switch table @ 0x5060.
+ * Logical key/button actions (0..26) matching Gamo2 K28 official ps4_key_sort.png & SS141_HOST_V40.bin.
  */
 export const LOGICAL_KEYS = Object.freeze([
-  { id: 0, short: 'OFF', name: '비활성 (Unmapped)', category: 'none' },
-  // D-Pad
+  { id: 0, short: 'OFF', name: '비활성 (Null)', category: 'none' },
+  // D-Pad (1..4)
   { id: 1, short: '↑', name: 'D-Pad Up (↑)', category: 'dpad' },
-  { id: 2, short: '←', name: 'D-Pad Left (←)', category: 'dpad' },
-  { id: 3, short: '→', name: 'D-Pad Right (→)', category: 'dpad' },
-  { id: 4, short: '↓', name: 'D-Pad Down (↓)', category: 'dpad' },
-  // Face buttons
-  { id: 5, short: '× / B', name: 'Cross / B (×)', category: 'face' },
-  { id: 6, short: '○ / A', name: 'Circle / A (○)', category: 'face' },
-  { id: 7, short: '△ / X', name: 'Triangle / X (△)', category: 'face' },
-  { id: 8, short: '□ / Y', name: 'Square / Y (□)', category: 'face' },
-  // Shoulders & Triggers
+  { id: 2, short: '↓', name: 'D-Pad Down (↓)', category: 'dpad' },
+  { id: 3, short: '←', name: 'D-Pad Left (←)', category: 'dpad' },
+  { id: 4, short: '→', name: 'D-Pad Right (→)', category: 'dpad' },
+  // Face buttons (5..8)
+  { id: 5, short: '×', name: 'Cross / B (×)', category: 'face' },
+  { id: 6, short: '○', name: 'Circle / A (○)', category: 'face' },
+  { id: 7, short: '△', name: 'Triangle / X (△)', category: 'face' },
+  { id: 8, short: '□', name: 'Square / Y (□)', category: 'face' },
+  // Shoulders & Triggers (9..14)
   { id: 9, short: 'L1', name: 'L1 / LB', category: 'shoulder' },
   { id: 10, short: 'R1', name: 'R1 / RB', category: 'shoulder' },
   { id: 11, short: 'L2', name: 'L2 / LT', category: 'shoulder' },
   { id: 12, short: 'R2', name: 'R2 / RT', category: 'shoulder' },
   { id: 13, short: 'L3', name: 'L3 (LS Click)', category: 'shoulder' },
   { id: 14, short: 'R3', name: 'R3 (RS Click)', category: 'shoulder' },
-  // System buttons
-  { id: 15, short: 'SHARE', name: 'Share / Select (−)', category: 'system' },
-  { id: 16, short: 'TOUCH', name: 'Touchpad / Capture', category: 'system' },
-  { id: 17, short: 'OPT', name: 'Options / Start (+)', category: 'system' },
-  { id: 18, short: 'HOME', name: 'PS / Home / Guide', category: 'system' },
-  // Analog Sticks
-  { id: 19, short: 'LS ←', name: 'L-Stick Left', category: 'stick' },
-  { id: 20, short: 'LS →', name: 'L-Stick Right', category: 'stick' },
-  { id: 21, short: 'RS ←', name: 'R-Stick Left', category: 'stick' },
-  { id: 22, short: 'RS →', name: 'R-Stick Right', category: 'stick' },
-  { id: 23, short: 'LS ↑', name: 'L-Stick Up', category: 'stick' },
-  { id: 24, short: 'LS ↓', name: 'L-Stick Down', category: 'stick' },
-  { id: 25, short: 'RS ↑', name: 'R-Stick Up', category: 'stick' },
-  { id: 26, short: 'RS ↓', name: 'R-Stick Down', category: 'stick' },
+  // System buttons (15..18)
+  { id: 15, short: 'SH', name: 'Share / Select (−)', category: 'system' },
+  { id: 16, short: 'PD', name: 'Touchpad / Capture', category: 'system' },
+  { id: 17, short: 'OP', name: 'Options / Start (+)', category: 'system' },
+  { id: 18, short: 'PS', name: 'PS / Home / Guide', category: 'system' },
+  // Analog Sticks (19..26)
+  { id: 19, short: 'LS↑', name: 'L-Stick Up', category: 'stick' },
+  { id: 20, short: 'LS↓', name: 'L-Stick Down', category: 'stick' },
+  { id: 21, short: 'LS←', name: 'L-Stick Left', category: 'stick' },
+  { id: 22, short: 'LS→', name: 'L-Stick Right', category: 'stick' },
+  { id: 23, short: 'RS↑', name: 'R-Stick Up', category: 'stick' },
+  { id: 24, short: 'RS↓', name: 'R-Stick Down', category: 'stick' },
+  { id: 25, short: 'RS←', name: 'R-Stick Left', category: 'stick' },
+  { id: 26, short: 'RS→', name: 'R-Stick Right', category: 'stick' },
 ]);
 
 /**
- * Physical 28-key Gamo2 K28 layout (4 rows × 8u grid).
- * B41 and B44 are fixed hardware FN/system keys (index: null).
- * The remaining 26 keys map to profile indices 0..25.
+ * Exact physical 28-key Gamo2 K28 layout (12-column × 4-row grid) matching gamo2.com/en/product/k28/ layout.png:
+ * - Row 1 (top):    B41(1u) + B42(3u) + [LED Screen cols 5..8, rows 1..3] + B43(3u) + B44(1u, FN)
+ * - Row 2:          B31..B34(4×1u)    + [LED Screen]                      + B35..B38(4×1u)
+ * - Row 3:          B21..B24(4×1u)    + [LED Screen]                      + B25..B28(4×1u)
+ * - Row 4 (bottom): B11..B13(3×1u)    + B14(3u) + B15(3u)                 + B16..B18(3×1u)
+ *
+ * B41 and B44 are fixed hardware FN/system keys (index: null); the remaining 26 keys map to profile indices 0..25.
  */
 export const K28_PHYSICAL_LAYOUT = Object.freeze([
-  // Row 4 (Top): 1u + 3u + 3u + 1u = 8u
-  { code: 'B41', row: 4, span: 1, index: null, fixedLabel: 'FN-L' },
-  { code: 'B42', row: 4, span: 3, index: 0 },
-  { code: 'B43', row: 4, span: 3, index: 1 },
-  { code: 'B44', row: 4, span: 1, index: null, fixedLabel: 'FN-R' },
-  // Row 3: 8 × 1u
-  ...Array.from({ length: 8 }, (_, i) => ({ code: `B3${i + 1}`, row: 3, span: 1, index: 2 + i })),
-  // Row 2: 8 × 1u
-  ...Array.from({ length: 8 }, (_, i) => ({ code: `B2${i + 1}`, row: 2, span: 1, index: 10 + i })),
-  // Row 1 (Bottom): 8 × 1u
-  ...Array.from({ length: 8 }, (_, i) => ({ code: `B1${i + 1}`, row: 1, span: 1, index: 18 + i })),
+  // Top row (gridRow 1): 1u + 3u + [4u LED] + 3u + 1u = 12u
+  { code: 'B41', col: 1, row: 1, span: 1, index: null, fixedLabel: 'FN' },
+  { code: 'B42', col: 2, row: 1, span: 3, index: 0 },
+  { code: 'B43', col: 9, row: 1, span: 3, index: 1 },
+  { code: 'B44', col: 12, row: 1, span: 1, index: null, fixedLabel: 'FN' },
+  // Second row (gridRow 2): 4×1u + [4u LED] + 4×1u = 12u
+  { code: 'B31', col: 1, row: 2, span: 1, index: 2 },
+  { code: 'B32', col: 2, row: 2, span: 1, index: 3 },
+  { code: 'B33', col: 3, row: 2, span: 1, index: 4 },
+  { code: 'B34', col: 4, row: 2, span: 1, index: 5 },
+  { code: 'B35', col: 9, row: 2, span: 1, index: 6 },
+  { code: 'B36', col: 10, row: 2, span: 1, index: 7 },
+  { code: 'B37', col: 11, row: 2, span: 1, index: 8 },
+  { code: 'B38', col: 12, row: 2, span: 1, index: 9 },
+  // Third row (gridRow 3): 4×1u + [4u LED] + 4×1u = 12u
+  { code: 'B21', col: 1, row: 3, span: 1, index: 10 },
+  { code: 'B22', col: 2, row: 3, span: 1, index: 11 },
+  { code: 'B23', col: 3, row: 3, span: 1, index: 12 },
+  { code: 'B24', col: 4, row: 3, span: 1, index: 13 },
+  { code: 'B25', col: 9, row: 3, span: 1, index: 14 },
+  { code: 'B26', col: 10, row: 3, span: 1, index: 15 },
+  { code: 'B27', col: 11, row: 3, span: 1, index: 16 },
+  { code: 'B28', col: 12, row: 3, span: 1, index: 17 },
+  // Bottom row (gridRow 4): 3×1u + 3u + 3u + 3×1u = 12u
+  { code: 'B11', col: 1, row: 4, span: 1, index: 18 },
+  { code: 'B12', col: 2, row: 4, span: 1, index: 19 },
+  { code: 'B13', col: 3, row: 4, span: 1, index: 20 },
+  { code: 'B14', col: 4, row: 4, span: 3, index: 21 },
+  { code: 'B15', col: 7, row: 4, span: 3, index: 22 },
+  { code: 'B16', col: 10, row: 4, span: 1, index: 23 },
+  { code: 'B17', col: 11, row: 4, span: 1, index: 24 },
+  { code: 'B18', col: 12, row: 4, span: 1, index: 25 },
 ]);
 
 /**
