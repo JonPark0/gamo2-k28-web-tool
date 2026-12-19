@@ -189,6 +189,7 @@ export class WebHidTransport {
   constructor(device) {
     this.device = device;
     this._waiters = [];
+    this._queue = [];
     this._onInputReport = (event) => {
       const bytes = new Uint8Array(
         event.data.buffer,
@@ -201,11 +202,15 @@ export class WebHidTransport {
       if (waiter) {
         clearTimeout(waiter.timer);
         waiter.resolve(copy);
+      } else {
+        this._queue.push(copy);
+        if (this._queue.length > 32) this._queue.shift();
       }
     };
   }
 
   async open() {
+    this._queue.length = 0;
     if (!this.device.opened) {
       await this.device.open();
     }
@@ -214,6 +219,7 @@ export class WebHidTransport {
 
   async close() {
     this.device.removeEventListener('inputreport', this._onInputReport);
+    this._queue.length = 0;
     while (this._waiters.length > 0) {
       const w = this._waiters.shift();
       clearTimeout(w.timer);
@@ -236,6 +242,9 @@ export class WebHidTransport {
    * @returns {Promise<Uint8Array>}
    */
   read(timeoutMs = 2000) {
+    if (this._queue.length > 0) {
+      return Promise.resolve(this._queue.shift());
+    }
     return new Promise((resolve, reject) => {
       const entry = {
         resolve,
@@ -287,6 +296,48 @@ export class NuvotonIspClient {
   }
 
   /**
+   * Wait for an HID input report whose packet number matches expectedRespPackno,
+   * skipping stale/idle reports (0x00 or previous command's cached IN buffer)
+   * just like UpdateV1.1.exe's ReadData loop.
+   * @param {number} expectedCsum
+   * @param {number} expectedRespPackno
+   * @param {number} timeoutMs
+   * @returns {Promise<Uint8Array>}
+   */
+  async _waitForResponse(expectedCsum, expectedRespPackno, timeoutMs) {
+    const deadline = Date.now() + timeoutMs;
+    let lastReason = 'No response received';
+
+    while (true) {
+      const remaining = deadline - Date.now();
+      if (remaining <= 0) {
+        throw new Error(`응답 시간 초과 (${timeoutMs}ms, 마지막 상태: ${lastReason})`);
+      }
+
+      const resp = await this.transport.read(remaining);
+      if (!resp || resp.length < 8) {
+        lastReason = 'Response shorter than 8 bytes';
+        continue;
+      }
+
+      const view = new DataView(resp.buffer, resp.byteOffset, resp.byteLength);
+      const respPackno = view.getUint32(4, true);
+
+      // Skip idle/stale IN reports until the MCU updates the IN buffer with our packno
+      if (respPackno !== (expectedRespPackno >>> 0)) {
+        lastReason = `stale packno ${respPackno} (waiting for ${expectedRespPackno})`;
+        continue;
+      }
+
+      const check = verifyResponse(resp, expectedCsum, expectedRespPackno);
+      if (!check.ok) {
+        throw new Error(check.reason);
+      }
+      return resp;
+    }
+  }
+
+  /**
    * Send a command packet and wait for verified response.
    * @param {number} cmd
    * @param {Uint8Array | null} payload
@@ -299,14 +350,10 @@ export class NuvotonIspClient {
     const expectedCsum = calcChecksum(pkt);
     const expectedRespPackno = (sentPackno + 1) >>> 0;
 
-    const readPromise = this.transport.read(timeoutMs);
+    const waitPromise = this._waitForResponse(expectedCsum, expectedRespPackno, timeoutMs);
     await this.transport.write(pkt);
-    const resp = await readPromise;
+    const resp = await waitPromise;
 
-    const check = verifyResponse(resp, expectedCsum, expectedRespPackno);
-    if (!check.ok) {
-      throw new Error(`ISP 응답 검증 실패 (CMD 0x${cmd.toString(16)}): ${check.reason}`);
-    }
     this.packno = (sentPackno + 2) >>> 0;
     return resp;
   }
@@ -384,13 +431,12 @@ export class NuvotonIspClient {
 
       // First packet triggers flash page erase in LDROM, so allow longer timeout (10s)
       const timeoutMs = i === 0 ? 10000 : 3000;
-      const readPromise = this.transport.read(timeoutMs);
+      const waitPromise = this._waitForResponse(expectedCsum, expectedRespPackno, timeoutMs);
       await this.transport.write(pkt);
-      const resp = await readPromise;
-
-      const check = verifyResponse(resp, expectedCsum, expectedRespPackno);
-      if (!check.ok) {
-        throw new Error(`플래싱 오류 (패킷 ${i + 1}/${total}): ${check.reason}`);
+      try {
+        await waitPromise;
+      } catch (err) {
+        throw new Error(`플래싱 오류 (패킷 ${i + 1}/${total}): ${err.message}`);
       }
       this.packno = (sentPackno + 2) >>> 0;
 

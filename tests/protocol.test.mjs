@@ -249,3 +249,19 @@ test('End-to-end NuvotonIspClient flashes real SS141_HOST_V40.bin and 512B confi
   assert.equal(transport.rebooted, true);
   await client.disconnect();
 });
+
+test('NuvotonIspClient skips stale/zero HID input reports before matching packno', async () => {
+  const transport = new MockLdromTransport({ deviceId: 0x00126000, fwVer: 0x26 });
+  // Pre-queue a zero report and a stale previous-session report (packno=0 and packno=99)
+  transport._deliver(new Uint8Array(64));
+  const stale = new Uint8Array(64);
+  new DataView(stale.buffer).setUint16(0, 0x00a6, true);
+  new DataView(stale.buffer).setUint32(4, 99, true);
+  transport._deliver(stale);
+
+  const client = new NuvotonIspClient(transport);
+  const info = await client.connect({});
+  assert.equal(info.fwVersion, 'V2.6');
+  assert.equal(info.deviceIdHex, '0x00126000');
+  await client.disconnect();
+});
