@@ -1,0 +1,5657 @@
+{
+  "0x00005200": {
+    "flashKB": 8,
+    "name": "M052LAN",
+    "ramKB": 4
+  },
+  "0x00005201": {
+    "flashKB": 8,
+    "name": "M052PAN",
+    "ramKB": 4
+  },
+  "0x00005202": {
+    "flashKB": 8,
+    "name": "M052YAN",
+    "ramKB": 4
+  },
+  "0x00005203": {
+    "flashKB": 8,
+    "name": "M052ZAN",
+    "ramKB": 4
+  },
+  "0x00005400": {
+    "flashKB": 16,
+    "name": "M054LAN",
+    "ramKB": 4
+  },
+  "0x00005401": {
+    "flashKB": 16,
+    "name": "M054PAN",
+    "ramKB": 4
+  },
+  "0x00005402": {
+    "flashKB": 16,
+    "name": "M054YAN",
+    "ramKB": 4
+  },
+  "0x00005403": {
+    "flashKB": 16,
+    "name": "M054ZAN",
+    "ramKB": 4
+  },
+  "0x00005800": {
+    "flashKB": 32,
+    "name": "M058LAN",
+    "ramKB": 4
+  },
+  "0x00005801": {
+    "flashKB": 32,
+    "name": "M058PAN",
+    "ramKB": 4
+  },
+  "0x00005802": {
+    "flashKB": 32,
+    "name": "M058YAN",
+    "ramKB": 4
+  },
+  "0x00005803": {
+    "flashKB": 32,
+    "name": "M058ZAN",
+    "ramKB": 4
+  },
+  "0x00005810": {
+    "flashKB": 32,
+    "name": "M058SLAN",
+    "ramKB": 4
+  },
+  "0x00005813": {
+    "flashKB": 32,
+    "name": "M058SZAN",
+    "ramKB": 4
+  },
+  "0x00005816": {
+    "flashKB": 32,
+    "name": "M058SSAN",
+    "ramKB": 4
+  },
+  "0x00005818": {
+    "flashKB": 32,
+    "name": "M058SFAN",
+    "ramKB": 4
+  },
+  "0x00005a00": {
+    "flashKB": 64,
+    "name": "M0516LAN",
+    "ramKB": 4
+  },
+  "0x00005a01": {
+    "flashKB": 64,
+    "name": "M0516PAN",
+    "ramKB": 4
+  },
+  "0x00005a02": {
+    "flashKB": 64,
+    "name": "M0516YAN",
+    "ramKB": 4
+  },
+  "0x00005a03": {
+    "flashKB": 64,
+    "name": "M0516ZAN",
+    "ramKB": 4
+  },
+  "0x0000c140": {
+    "flashKB": 128,
+    "name": "TEST_CHIP",
+    "ramKB": 16
+  },
+  "0x00010000": {
+    "flashKB": 128,
+    "name": "NUC100LE3AN",
+    "ramKB": 16
+  },
+  "0x00010001": {
+    "flashKB": 128,
+    "name": "NUC100LE2AN",
+    "ramKB": 8
+  },
+  "0x00010002": {
+    "flashKB": 128,
+    "name": "NUC100LE1AN",
+    "ramKB": 4
+  },
+  "0x00010003": {
+    "flashKB": 64,
+    "name": "NUC100LD3AN",
+    "ramKB": 16
+  },
+  "0x00010004": {
+    "flashKB": 64,
+    "name": "NUC100LD2AN",
+    "ramKB": 8
+  },
+  "0x00010005": {
+    "flashKB": 64,
+    "name": "NUC100LD1AN",
+    "ramKB": 4
+  },
+  "0x00010006": {
+    "flashKB": 32,
+    "name": "NUC100LC3AN",
+    "ramKB": 16
+  },
+  "0x00010007": {
+    "flashKB": 32,
+    "name": "NUC100LC2AN",
+    "ramKB": 8
+  },
+  "0x00010008": {
+    "flashKB": 32,
+    "name": "NUC100LC1AN",
+    "ramKB": 4
+  },
+  "0x00010009": {
+    "flashKB": 128,
+    "name": "NUC100RE3AN",
+    "ramKB": 16
+  },
+  "0x00010010": {
+    "flashKB": 128,
+    "name": "NUC100RE2AN",
+    "ramKB": 8
+  },
+  "0x00010011": {
+    "flashKB": 128,
+    "name": "NUC100RE1AN",
+    "ramKB": 4
+  },
+  "0x00010012": {
+    "flashKB": 64,
+    "name": "NUC100RD3AN",
+    "ramKB": 16
+  },
+  "0x00010013": {
+    "flashKB": 64,
+    "name": "NUC100RD2AN",
+    "ramKB": 8
+  },
+  "0x00010014": {
+    "flashKB": 64,
+    "name": "NUC100RD1AN",
+    "ramKB": 4
+  },
+  "0x00010015": {
+    "flashKB": 32,
+    "name": "NUC100RC3AN",
+    "ramKB": 16
+  },
+  "0x00010016": {
+    "flashKB": 32,
+    "name": "NUC100RC2AN",
+    "ramKB": 8
+  },
+  "0x00010017": {
+    "flashKB": 32,
+    "name": "NUC100RC1AN",
+    "ramKB": 4
+  },
+  "0x00010018": {
+    "flashKB": 128,
+    "name": "NUC100VE3AN",
+    "ramKB": 16
+  },
+  "0x00010019": {
+    "flashKB": 128,
+    "name": "NUC100VE2AN",
+    "ramKB": 8
+  },
+  "0x00010020": {
+    "flashKB": 128,
+    "name": "NUC100VE1AN",
+    "ramKB": 4
+  },
+  "0x00010021": {
+    "flashKB": 64,
+    "name": "NUC100VD3AN",
+    "ramKB": 16
+  },
+  "0x00010022": {
+    "flashKB": 64,
+    "name": "NUC100VD2AN",
+    "ramKB": 8
+  },
+  "0x00010023": {
+    "flashKB": 64,
+    "name": "NUC100VD1AN",
+    "ramKB": 4
+  },
+  "0x00010024": {
+    "flashKB": 32,
+    "name": "NUC100VC3AN",
+    "ramKB": 16
+  },
+  "0x00010025": {
+    "flashKB": 32,
+    "name": "NUC100VC2AN",
+    "ramKB": 8
+  },
+  "0x00010026": {
+    "flashKB": 32,
+    "name": "NUC100VC1AN",
+    "ramKB": 4
+  },
+  "0x00010100": {
+    "flashKB": 128,
+    "name": "NUC101LE3AN",
+    "ramKB": 16
+  },
+  "0x00010101": {
+    "flashKB": 128,
+    "name": "NUC101LE2AN",
+    "ramKB": 8
+  },
+  "0x00010102": {
+    "flashKB": 128,
+    "name": "NUC101LE1AN",
+    "ramKB": 4
+  },
+  "0x00010103": {
+    "flashKB": 64,
+    "name": "NUC101LD3AN",
+    "ramKB": 16
+  },
+  "0x00010104": {
+    "flashKB": 64,
+    "name": "NUC101LD2AN",
+    "ramKB": 8
+  },
+  "0x00010105": {
+    "flashKB": 64,
+    "name": "NUC101LD1AN",
+    "ramKB": 4
+  },
+  "0x00010106": {
+    "flashKB": 32,
+    "name": "NUC101LC3AN",
+    "ramKB": 16
+  },
+  "0x00010107": {
+    "flashKB": 32,
+    "name": "NUC101LC2AN",
+    "ramKB": 8
+  },
+  "0x00010108": {
+    "flashKB": 32,
+    "name": "NUC101LC1AN",
+    "ramKB": 4
+  },
+  "0x00010109": {
+    "flashKB": 128,
+    "name": "NUC101RE3AN",
+    "ramKB": 16
+  },
+  "0x00010110": {
+    "flashKB": 128,
+    "name": "NUC101RE2AN",
+    "ramKB": 8
+  },
+  "0x00010111": {
+    "flashKB": 128,
+    "name": "NUC101RE1AN",
+    "ramKB": 4
+  },
+  "0x00010112": {
+    "flashKB": 64,
+    "name": "NUC101RD3AN",
+    "ramKB": 16
+  },
+  "0x00010113": {
+    "flashKB": 64,
+    "name": "NUC101RD2AN",
+    "ramKB": 8
+  },
+  "0x00010114": {
+    "flashKB": 64,
+    "name": "NUC101RD1AN",
+    "ramKB": 4
+  },
+  "0x00010115": {
+    "flashKB": 32,
+    "name": "NUC101RC3AN",
+    "ramKB": 16
+  },
+  "0x00010116": {
+    "flashKB": 32,
+    "name": "NUC101RC2AN",
+    "ramKB": 8
+  },
+  "0x00010117": {
+    "flashKB": 32,
+    "name": "NUC101RC1AN",
+    "ramKB": 4
+  },
+  "0x00010118": {
+    "flashKB": 128,
+    "name": "NUC101VE3AN",
+    "ramKB": 16
+  },
+  "0x00010119": {
+    "flashKB": 128,
+    "name": "NUC101VE2AN",
+    "ramKB": 8
+  },
+  "0x00010120": {
+    "flashKB": 128,
+    "name": "NUC101VE1AN",
+    "ramKB": 4
+  },
+  "0x00010121": {
+    "flashKB": 64,
+    "name": "NUC101VD3AN",
+    "ramKB": 16
+  },
+  "0x00010122": {
+    "flashKB": 64,
+    "name": "NUC101VD2AN",
+    "ramKB": 8
+  },
+  "0x00010123": {
+    "flashKB": 64,
+    "name": "NUC101VD1AN",
+    "ramKB": 4
+  },
+  "0x00010124": {
+    "flashKB": 32,
+    "name": "NUC101VC3AN",
+    "ramKB": 16
+  },
+  "0x00010125": {
+    "flashKB": 32,
+    "name": "NUC101VC2AN",
+    "ramKB": 8
+  },
+  "0x00010126": {
+    "flashKB": 32,
+    "name": "NUC101VC1AN",
+    "ramKB": 4
+  },
+  "0x00010204": {
+    "flashKB": 64,
+    "name": "NUC102LD2AN",
+    "ramKB": 8
+  },
+  "0x00010208": {
+    "flashKB": 32,
+    "name": "NUC102LC1AN",
+    "ramKB": 4
+  },
+  "0x00010231": {
+    "flashKB": 64,
+    "name": "NUC102ZD2AN",
+    "ramKB": 8
+  },
+  "0x00010235": {
+    "flashKB": 32,
+    "name": "NUC102ZC1AN",
+    "ramKB": 4
+  },
+  "0x00010248": {
+    "flashKB": 16,
+    "name": "NUC102RB3AN",
+    "ramKB": 16
+  },
+  "0x00010249": {
+    "flashKB": 16,
+    "name": "NUC102RB2AN",
+    "ramKB": 8
+  },
+  "0x00010250": {
+    "flashKB": 16,
+    "name": "NUC102RB1AN",
+    "ramKB": 4
+  },
+  "0x00010251": {
+    "flashKB": 8,
+    "name": "NUC102RA3AN",
+    "ramKB": 16
+  },
+  "0x00010252": {
+    "flashKB": 8,
+    "name": "NUC102RA2AN",
+    "ramKB": 8
+  },
+  "0x00010253": {
+    "flashKB": 8,
+    "name": "NUC102RA1AN",
+    "ramKB": 4
+  },
+  "0x00010254": {
+    "flashKB": 16,
+    "name": "NUC102VB3AN",
+    "ramKB": 16
+  },
+  "0x00010255": {
+    "flashKB": 16,
+    "name": "NUC102VB2AN",
+    "ramKB": 8
+  },
+  "0x00010256": {
+    "flashKB": 16,
+    "name": "NUC102VB1AN",
+    "ramKB": 4
+  },
+  "0x00010257": {
+    "flashKB": 8,
+    "name": "NUC102VA3AN",
+    "ramKB": 16
+  },
+  "0x00010258": {
+    "flashKB": 8,
+    "name": "NUC102VA2AN",
+    "ramKB": 8
+  },
+  "0x00010259": {
+    "flashKB": 8,
+    "name": "NUC102VA1AN",
+    "ramKB": 4
+  },
+  "0x00010260": {
+    "flashKB": 8,
+    "name": "NUC102LA0AN",
+    "ramKB": 2
+  },
+  "0x00010261": {
+    "flashKB": 16,
+    "name": "NUC102LB0AN",
+    "ramKB": 2
+  },
+  "0x00010262": {
+    "flashKB": 32,
+    "name": "NUC102LC0AN",
+    "ramKB": 2
+  },
+  "0x00010263": {
+    "flashKB": 64,
+    "name": "NUC102LD0AN",
+    "ramKB": 2
+  },
+  "0x00010264": {
+    "flashKB": 8,
+    "name": "NUC102RA0AN",
+    "ramKB": 2
+  },
+  "0x00010265": {
+    "flashKB": 16,
+    "name": "NUC102RB0AN",
+    "ramKB": 2
+  },
+  "0x00010266": {
+    "flashKB": 32,
+    "name": "NUC102RC0AN",
+    "ramKB": 2
+  },
+  "0x00010267": {
+    "flashKB": 64,
+    "name": "NUC102RD0AN",
+    "ramKB": 2
+  },
+  "0x00010268": {
+    "flashKB": 8,
+    "name": "NUC102VA0AN",
+    "ramKB": 2
+  },
+  "0x00010269": {
+    "flashKB": 16,
+    "name": "NUC102VB0AN",
+    "ramKB": 2
+  },
+  "0x00010270": {
+    "flashKB": 32,
+    "name": "NUC102VC0AN",
+    "ramKB": 2
+  },
+  "0x00010271": {
+    "flashKB": 64,
+    "name": "NUC102VD0AN",
+    "ramKB": 2
+  },
+  "0x00010272": {
+    "flashKB": 8,
+    "name": "NUC102ZA0AN",
+    "ramKB": 2
+  },
+  "0x00010273": {
+    "flashKB": 16,
+    "name": "NUC102ZB0AN",
+    "ramKB": 2
+  },
+  "0x00010274": {
+    "flashKB": 32,
+    "name": "NUC102ZC0AN",
+    "ramKB": 2
+  },
+  "0x00010275": {
+    "flashKB": 64,
+    "name": "NUC102ZD0AN",
+    "ramKB": 2
+  },
+  "0x00010325": {
+    "flashKB": 36,
+    "name": "NUC103LC2AN",
+    "ramKB": 12
+  },
+  "0x00010335": {
+    "flashKB": 68,
+    "name": "NUC103LD4AN",
+    "ramKB": 20
+  },
+  "0x00010345": {
+    "flashKB": 36,
+    "name": "NUC103ZC2AN",
+    "ramKB": 12
+  },
+  "0x00010355": {
+    "flashKB": 68,
+    "name": "NUC103ZD4AN",
+    "ramKB": 20
+  },
+  "0x00010525": {
+    "flashKB": 36,
+    "name": "NUC105LC2AN",
+    "ramKB": 12
+  },
+  "0x00010535": {
+    "flashKB": 68,
+    "name": "NUC105LD4AN",
+    "ramKB": 20
+  },
+  "0x00010545": {
+    "flashKB": 36,
+    "name": "NUC105ZC2AN",
+    "ramKB": 12
+  },
+  "0x00010555": {
+    "flashKB": 68,
+    "name": "NUC105ZD4AN",
+    "ramKB": 20
+  },
+  "0x00012000": {
+    "flashKB": 128,
+    "name": "NUC120LE3AN",
+    "ramKB": 16
+  },
+  "0x00012001": {
+    "flashKB": 128,
+    "name": "NUC120LE2AN",
+    "ramKB": 8
+  },
+  "0x00012002": {
+    "flashKB": 128,
+    "name": "NUC120LE1AN",
+    "ramKB": 4
+  },
+  "0x00012003": {
+    "flashKB": 64,
+    "name": "NUC120LD3AN",
+    "ramKB": 16
+  },
+  "0x00012004": {
+    "flashKB": 64,
+    "name": "NUC120LD2AN",
+    "ramKB": 8
+  },
+  "0x00012005": {
+    "flashKB": 64,
+    "name": "NUC120LD1AN",
+    "ramKB": 4
+  },
+  "0x00012006": {
+    "flashKB": 32,
+    "name": "NUC120LC3AN",
+    "ramKB": 16
+  },
+  "0x00012007": {
+    "flashKB": 32,
+    "name": "NUC120LC2AN",
+    "ramKB": 8
+  },
+  "0x00012008": {
+    "flashKB": 32,
+    "name": "NUC120LC1AN",
+    "ramKB": 4
+  },
+  "0x00012009": {
+    "flashKB": 128,
+    "name": "NUC120RE3AN",
+    "ramKB": 16
+  },
+  "0x00012010": {
+    "flashKB": 128,
+    "name": "NUC120RE2AN",
+    "ramKB": 8
+  },
+  "0x00012011": {
+    "flashKB": 128,
+    "name": "NUC120RE1AN",
+    "ramKB": 4
+  },
+  "0x00012012": {
+    "flashKB": 64,
+    "name": "NUC120RD3AN",
+    "ramKB": 16
+  },
+  "0x00012013": {
+    "flashKB": 64,
+    "name": "NUC120RD2AN",
+    "ramKB": 8
+  },
+  "0x00012014": {
+    "flashKB": 64,
+    "name": "NUC120RD1AN",
+    "ramKB": 4
+  },
+  "0x00012015": {
+    "flashKB": 32,
+    "name": "NUC120RC3AN",
+    "ramKB": 16
+  },
+  "0x00012016": {
+    "flashKB": 32,
+    "name": "NUC120RC2AN",
+    "ramKB": 8
+  },
+  "0x00012017": {
+    "flashKB": 32,
+    "name": "NUC120RC1AN",
+    "ramKB": 4
+  },
+  "0x00012018": {
+    "flashKB": 128,
+    "name": "NUC120VE3AN",
+    "ramKB": 16
+  },
+  "0x00012019": {
+    "flashKB": 128,
+    "name": "NUC120VE2AN",
+    "ramKB": 8
+  },
+  "0x00012020": {
+    "flashKB": 128,
+    "name": "NUC120VE1AN",
+    "ramKB": 4
+  },
+  "0x00012021": {
+    "flashKB": 64,
+    "name": "NUC120VD3AN",
+    "ramKB": 16
+  },
+  "0x00012022": {
+    "flashKB": 64,
+    "name": "NUC120VD2AN",
+    "ramKB": 8
+  },
+  "0x00012023": {
+    "flashKB": 64,
+    "name": "NUC120VD1AN",
+    "ramKB": 4
+  },
+  "0x00012024": {
+    "flashKB": 32,
+    "name": "NUC120VC3AN",
+    "ramKB": 16
+  },
+  "0x00012025": {
+    "flashKB": 32,
+    "name": "NUC120VC2AN",
+    "ramKB": 8
+  },
+  "0x00012026": {
+    "flashKB": 32,
+    "name": "NUC120VC1AN",
+    "ramKB": 4
+  },
+  "0x00012204": {
+    "flashKB": 64,
+    "name": "NUC122LD2AN",
+    "ramKB": 8
+  },
+  "0x00012205": {
+    "flashKB": 64,
+    "name": "NUC122LD1AN",
+    "ramKB": 4
+  },
+  "0x00012207": {
+    "flashKB": 32,
+    "name": "NUC122LC2AN",
+    "ramKB": 8
+  },
+  "0x00012208": {
+    "flashKB": 32,
+    "name": "NUC122LC1AN",
+    "ramKB": 4
+  },
+  "0x00012213": {
+    "flashKB": 64,
+    "name": "NUC122RD2AN",
+    "ramKB": 8
+  },
+  "0x00012214": {
+    "flashKB": 64,
+    "name": "NUC122RD1AN",
+    "ramKB": 4
+  },
+  "0x00012216": {
+    "flashKB": 32,
+    "name": "NUC122RC2AN",
+    "ramKB": 8
+  },
+  "0x00012217": {
+    "flashKB": 32,
+    "name": "NUC122RC1AN",
+    "ramKB": 4
+  },
+  "0x00012222": {
+    "flashKB": 64,
+    "name": "NUC122SD2AN",
+    "ramKB": 8
+  },
+  "0x00012223": {
+    "flashKB": 64,
+    "name": "NUC122SD1AN",
+    "ramKB": 4
+  },
+  "0x00012225": {
+    "flashKB": 32,
+    "name": "NUC122SC2AN",
+    "ramKB": 8
+  },
+  "0x00012226": {
+    "flashKB": 32,
+    "name": "NUC122SC1AN",
+    "ramKB": 4
+  },
+  "0x00012231": {
+    "flashKB": 64,
+    "name": "NUC122ZD2AN",
+    "ramKB": 8
+  },
+  "0x00012232": {
+    "flashKB": 64,
+    "name": "NUC122ZD1AN",
+    "ramKB": 4
+  },
+  "0x00012234": {
+    "flashKB": 32,
+    "name": "NUC122ZC2AN",
+    "ramKB": 8
+  },
+  "0x00012235": {
+    "flashKB": 32,
+    "name": "NUC122ZC1AN",
+    "ramKB": 4
+  },
+  "0x00012237": {
+    "flashKB": 16,
+    "name": "NUC122ZB2AN",
+    "ramKB": 8
+  },
+  "0x00012238": {
+    "flashKB": 16,
+    "name": "NUC122ZB1AN",
+    "ramKB": 4
+  },
+  "0x00012240": {
+    "flashKB": 8,
+    "name": "NUC122ZA2AN",
+    "ramKB": 8
+  },
+  "0x00012241": {
+    "flashKB": 8,
+    "name": "NUC122ZA1AN",
+    "ramKB": 4
+  },
+  "0x00012243": {
+    "flashKB": 16,
+    "name": "NUC122LB2AN",
+    "ramKB": 8
+  },
+  "0x00012244": {
+    "flashKB": 16,
+    "name": "NUC122LB1AN",
+    "ramKB": 4
+  },
+  "0x00012246": {
+    "flashKB": 8,
+    "name": "NUC122LA2AN",
+    "ramKB": 8
+  },
+  "0x00012247": {
+    "flashKB": 8,
+    "name": "NUC122LA1AN",
+    "ramKB": 4
+  },
+  "0x00012249": {
+    "flashKB": 16,
+    "name": "NUC122RB2AN",
+    "ramKB": 8
+  },
+  "0x00012250": {
+    "flashKB": 16,
+    "name": "NUC122RB1AN",
+    "ramKB": 4
+  },
+  "0x00012252": {
+    "flashKB": 8,
+    "name": "NUC122RA2AN",
+    "ramKB": 8
+  },
+  "0x00012253": {
+    "flashKB": 8,
+    "name": "NUC122RA1AN",
+    "ramKB": 4
+  },
+  "0x00012255": {
+    "flashKB": 16,
+    "name": "NUC122SB2AN",
+    "ramKB": 8
+  },
+  "0x00012256": {
+    "flashKB": 16,
+    "name": "NUC122SB1AN",
+    "ramKB": 4
+  },
+  "0x00012258": {
+    "flashKB": 8,
+    "name": "NUC122SA2AN",
+    "ramKB": 8
+  },
+  "0x00012259": {
+    "flashKB": 8,
+    "name": "NUC122SA1AN",
+    "ramKB": 4
+  },
+  "0x00012260": {
+    "flashKB": 8,
+    "name": "NUC122LA0AN",
+    "ramKB": 2
+  },
+  "0x00012261": {
+    "flashKB": 16,
+    "name": "NUC122LB0AN",
+    "ramKB": 2
+  },
+  "0x00012262": {
+    "flashKB": 32,
+    "name": "NUC122LC0AN",
+    "ramKB": 2
+  },
+  "0x00012263": {
+    "flashKB": 64,
+    "name": "NUC122LD0AN",
+    "ramKB": 2
+  },
+  "0x00012264": {
+    "flashKB": 8,
+    "name": "NUC122RA0AN",
+    "ramKB": 2
+  },
+  "0x00012265": {
+    "flashKB": 16,
+    "name": "NUC122RB0AN",
+    "ramKB": 2
+  },
+  "0x00012266": {
+    "flashKB": 32,
+    "name": "NUC122RC0AN",
+    "ramKB": 2
+  },
+  "0x00012267": {
+    "flashKB": 64,
+    "name": "NUC122RD0AN",
+    "ramKB": 2
+  },
+  "0x00012268": {
+    "flashKB": 8,
+    "name": "NUC122SA0AN",
+    "ramKB": 2
+  },
+  "0x00012269": {
+    "flashKB": 16,
+    "name": "NUC122SB0AN",
+    "ramKB": 2
+  },
+  "0x00012270": {
+    "flashKB": 32,
+    "name": "NUC122SC0AN",
+    "ramKB": 2
+  },
+  "0x00012271": {
+    "flashKB": 64,
+    "name": "NUC122SD0AN",
+    "ramKB": 2
+  },
+  "0x00012272": {
+    "flashKB": 8,
+    "name": "NUC122ZA0AN",
+    "ramKB": 2
+  },
+  "0x00012273": {
+    "flashKB": 16,
+    "name": "NUC122ZB0AN",
+    "ramKB": 2
+  },
+  "0x00012274": {
+    "flashKB": 32,
+    "name": "NUC122ZC0AN",
+    "ramKB": 2
+  },
+  "0x00012275": {
+    "flashKB": 64,
+    "name": "NUC122ZD0AN",
+    "ramKB": 2
+  },
+  "0x00012277": {
+    "flashKB": 64,
+    "name": "NUC122YD2AN",
+    "ramKB": 8
+  },
+  "0x00012278": {
+    "flashKB": 64,
+    "name": "NUC122YD1AN",
+    "ramKB": 4
+  },
+  "0x00012279": {
+    "flashKB": 64,
+    "name": "NUC122YD0AN",
+    "ramKB": 2
+  },
+  "0x00012281": {
+    "flashKB": 32,
+    "name": "NUC122YC2AN",
+    "ramKB": 8
+  },
+  "0x00012282": {
+    "flashKB": 32,
+    "name": "NUC122YC1AN",
+    "ramKB": 4
+  },
+  "0x00012283": {
+    "flashKB": 32,
+    "name": "NUC122YC0AN",
+    "ramKB": 2
+  },
+  "0x00012285": {
+    "flashKB": 16,
+    "name": "NUC122YB2AN",
+    "ramKB": 8
+  },
+  "0x00012286": {
+    "flashKB": 16,
+    "name": "NUC122YB1AN",
+    "ramKB": 4
+  },
+  "0x00012287": {
+    "flashKB": 16,
+    "name": "NUC122YB0AN",
+    "ramKB": 2
+  },
+  "0x00012289": {
+    "flashKB": 8,
+    "name": "NUC122YA2AN",
+    "ramKB": 8
+  },
+  "0x00012290": {
+    "flashKB": 8,
+    "name": "NUC122YA1AN",
+    "ramKB": 4
+  },
+  "0x00012291": {
+    "flashKB": 8,
+    "name": "NUC122YA0AN",
+    "ramKB": 2
+  },
+  "0x00012305": {
+    "flashKB": 36,
+    "name": "NUC123SC2AN",
+    "ramKB": 12
+  },
+  "0x00012315": {
+    "flashKB": 68,
+    "name": "NUC123SD4AN",
+    "ramKB": 20
+  },
+  "0x00012325": {
+    "flashKB": 36,
+    "name": "NUC123LC2AN",
+    "ramKB": 12
+  },
+  "0x00012335": {
+    "flashKB": 68,
+    "name": "NUC123LD4AN",
+    "ramKB": 20
+  },
+  "0x00012345": {
+    "flashKB": 36,
+    "name": "NUC123ZC2AN",
+    "ramKB": 12
+  },
+  "0x00012355": {
+    "flashKB": 68,
+    "name": "NUC123ZD4AN",
+    "ramKB": 20
+  },
+  "0x00013000": {
+    "flashKB": 128,
+    "name": "NUC130LE3AN",
+    "ramKB": 16
+  },
+  "0x00013001": {
+    "flashKB": 128,
+    "name": "NUC130LE2AN",
+    "ramKB": 8
+  },
+  "0x00013002": {
+    "flashKB": 128,
+    "name": "NUC130LE1AN",
+    "ramKB": 4
+  },
+  "0x00013003": {
+    "flashKB": 64,
+    "name": "NUC130LD3AN",
+    "ramKB": 16
+  },
+  "0x00013004": {
+    "flashKB": 64,
+    "name": "NUC130LD2AN",
+    "ramKB": 8
+  },
+  "0x00013005": {
+    "flashKB": 64,
+    "name": "NUC130LD1AN",
+    "ramKB": 4
+  },
+  "0x00013006": {
+    "flashKB": 32,
+    "name": "NUC130LC3AN",
+    "ramKB": 16
+  },
+  "0x00013007": {
+    "flashKB": 32,
+    "name": "NUC130LC2AN",
+    "ramKB": 8
+  },
+  "0x00013008": {
+    "flashKB": 32,
+    "name": "NUC130LC1AN",
+    "ramKB": 4
+  },
+  "0x00013009": {
+    "flashKB": 128,
+    "name": "NUC130RE3AN",
+    "ramKB": 16
+  },
+  "0x00013010": {
+    "flashKB": 128,
+    "name": "NUC130RE2AN",
+    "ramKB": 8
+  },
+  "0x00013011": {
+    "flashKB": 128,
+    "name": "NUC130RE1AN",
+    "ramKB": 4
+  },
+  "0x00013012": {
+    "flashKB": 64,
+    "name": "NUC130RD3AN",
+    "ramKB": 16
+  },
+  "0x00013013": {
+    "flashKB": 64,
+    "name": "NUC130RD2AN",
+    "ramKB": 8
+  },
+  "0x00013014": {
+    "flashKB": 64,
+    "name": "NUC130RD1AN",
+    "ramKB": 4
+  },
+  "0x00013015": {
+    "flashKB": 32,
+    "name": "NUC130RC3AN",
+    "ramKB": 16
+  },
+  "0x00013016": {
+    "flashKB": 32,
+    "name": "NUC130RC2AN",
+    "ramKB": 8
+  },
+  "0x00013017": {
+    "flashKB": 32,
+    "name": "NUC130RC1AN",
+    "ramKB": 4
+  },
+  "0x00013018": {
+    "flashKB": 128,
+    "name": "NUC130VE3AN",
+    "ramKB": 16
+  },
+  "0x00013019": {
+    "flashKB": 128,
+    "name": "NUC130VE2AN",
+    "ramKB": 8
+  },
+  "0x00013020": {
+    "flashKB": 128,
+    "name": "NUC130VE1AN",
+    "ramKB": 4
+  },
+  "0x00013021": {
+    "flashKB": 64,
+    "name": "NUC130VD3AN",
+    "ramKB": 16
+  },
+  "0x00013022": {
+    "flashKB": 64,
+    "name": "NUC130VD2AN",
+    "ramKB": 8
+  },
+  "0x00013023": {
+    "flashKB": 64,
+    "name": "NUC130VD1AN",
+    "ramKB": 4
+  },
+  "0x00013024": {
+    "flashKB": 32,
+    "name": "NUC130VC3AN",
+    "ramKB": 16
+  },
+  "0x00013025": {
+    "flashKB": 32,
+    "name": "NUC130VC2AN",
+    "ramKB": 8
+  },
+  "0x00013026": {
+    "flashKB": 32,
+    "name": "NUC130VC1AN",
+    "ramKB": 4
+  },
+  "0x00014000": {
+    "flashKB": 128,
+    "name": "NUC140LE3AN",
+    "ramKB": 16
+  },
+  "0x00014001": {
+    "flashKB": 128,
+    "name": "NUC140LE2AN",
+    "ramKB": 8
+  },
+  "0x00014002": {
+    "flashKB": 128,
+    "name": "NUC140LE1AN",
+    "ramKB": 4
+  },
+  "0x00014003": {
+    "flashKB": 64,
+    "name": "NUC140LD3AN",
+    "ramKB": 16
+  },
+  "0x00014004": {
+    "flashKB": 64,
+    "name": "NUC140LD2AN",
+    "ramKB": 8
+  },
+  "0x00014005": {
+    "flashKB": 64,
+    "name": "NUC140LD1AN",
+    "ramKB": 4
+  },
+  "0x00014006": {
+    "flashKB": 32,
+    "name": "NUC140LC3AN",
+    "ramKB": 16
+  },
+  "0x00014007": {
+    "flashKB": 32,
+    "name": "NUC140LC2AN",
+    "ramKB": 8
+  },
+  "0x00014008": {
+    "flashKB": 32,
+    "name": "NUC140LC1AN",
+    "ramKB": 4
+  },
+  "0x00014009": {
+    "flashKB": 128,
+    "name": "NUC140RE3AN",
+    "ramKB": 16
+  },
+  "0x00014010": {
+    "flashKB": 128,
+    "name": "NUC140RE2AN",
+    "ramKB": 8
+  },
+  "0x00014011": {
+    "flashKB": 128,
+    "name": "NUC140RE1AN",
+    "ramKB": 4
+  },
+  "0x00014012": {
+    "flashKB": 64,
+    "name": "NUC140RD3AN",
+    "ramKB": 16
+  },
+  "0x00014013": {
+    "flashKB": 64,
+    "name": "NUC140RD2AN",
+    "ramKB": 8
+  },
+  "0x00014014": {
+    "flashKB": 64,
+    "name": "NUC140RD1AN",
+    "ramKB": 4
+  },
+  "0x00014015": {
+    "flashKB": 32,
+    "name": "NUC140RC3AN",
+    "ramKB": 16
+  },
+  "0x00014016": {
+    "flashKB": 32,
+    "name": "NUC140RC2AN",
+    "ramKB": 8
+  },
+  "0x00014017": {
+    "flashKB": 32,
+    "name": "NUC140RC1AN",
+    "ramKB": 4
+  },
+  "0x00014018": {
+    "flashKB": 128,
+    "name": "NUC140VE3AN",
+    "ramKB": 16
+  },
+  "0x00014019": {
+    "flashKB": 128,
+    "name": "NUC140VE2AN",
+    "ramKB": 8
+  },
+  "0x00014020": {
+    "flashKB": 128,
+    "name": "NUC140VE1AN",
+    "ramKB": 4
+  },
+  "0x00014021": {
+    "flashKB": 64,
+    "name": "NUC140VD3AN",
+    "ramKB": 16
+  },
+  "0x00014022": {
+    "flashKB": 64,
+    "name": "NUC140VD2AN",
+    "ramKB": 8
+  },
+  "0x00014023": {
+    "flashKB": 64,
+    "name": "NUC140VD1AN",
+    "ramKB": 4
+  },
+  "0x00014024": {
+    "flashKB": 32,
+    "name": "NUC140VC3AN",
+    "ramKB": 16
+  },
+  "0x00014025": {
+    "flashKB": 32,
+    "name": "NUC140VC2AN",
+    "ramKB": 8
+  },
+  "0x00014026": {
+    "flashKB": 32,
+    "name": "NUC140VC1AN",
+    "ramKB": 4
+  },
+  "0x00020000": {
+    "flashKB": 128,
+    "name": "NUC200LE3AN",
+    "ramKB": 16
+  },
+  "0x00020004": {
+    "flashKB": 64,
+    "name": "NUC200LD2AN",
+    "ramKB": 8
+  },
+  "0x00020007": {
+    "flashKB": 32,
+    "name": "NUC200LC2AN",
+    "ramKB": 8
+  },
+  "0x00020018": {
+    "flashKB": 128,
+    "name": "NUC200VE3AN",
+    "ramKB": 16
+  },
+  "0x00020027": {
+    "flashKB": 128,
+    "name": "NUC200SE3AN",
+    "ramKB": 16
+  },
+  "0x00020031": {
+    "flashKB": 64,
+    "name": "NUC200SD2AN",
+    "ramKB": 8
+  },
+  "0x00020034": {
+    "flashKB": 32,
+    "name": "NUC200SC2AN",
+    "ramKB": 8
+  },
+  "0x00020035": {
+    "flashKB": 32,
+    "name": "NUC200SC1AN",
+    "ramKB": 4
+  },
+  "0x00022000": {
+    "flashKB": 128,
+    "name": "NUC220LE3AN",
+    "ramKB": 16
+  },
+  "0x00022004": {
+    "flashKB": 64,
+    "name": "NUC220LD2AN",
+    "ramKB": 8
+  },
+  "0x00022007": {
+    "flashKB": 32,
+    "name": "NUC220LC2AN",
+    "ramKB": 8
+  },
+  "0x00022018": {
+    "flashKB": 128,
+    "name": "NUC220VE3AN",
+    "ramKB": 16
+  },
+  "0x00022027": {
+    "flashKB": 128,
+    "name": "NUC220SE3AN",
+    "ramKB": 16
+  },
+  "0x00022031": {
+    "flashKB": 64,
+    "name": "NUC220SD2AN",
+    "ramKB": 8
+  },
+  "0x00022034": {
+    "flashKB": 32,
+    "name": "NUC220SC2AN",
+    "ramKB": 8
+  },
+  "0x00022035": {
+    "flashKB": 32,
+    "name": "NUC220SC1AN",
+    "ramKB": 4
+  },
+  "0x00023000": {
+    "flashKB": 128,
+    "name": "NUC230LE3AN",
+    "ramKB": 16
+  },
+  "0x00023004": {
+    "flashKB": 64,
+    "name": "NUC230LD2AN",
+    "ramKB": 8
+  },
+  "0x00023007": {
+    "flashKB": 32,
+    "name": "NUC230LC2AN",
+    "ramKB": 8
+  },
+  "0x00023018": {
+    "flashKB": 128,
+    "name": "NUC230VE3AN",
+    "ramKB": 16
+  },
+  "0x00023027": {
+    "flashKB": 128,
+    "name": "NUC230SE3AN",
+    "ramKB": 16
+  },
+  "0x00023031": {
+    "flashKB": 64,
+    "name": "NUC230SD2AN",
+    "ramKB": 8
+  },
+  "0x00023034": {
+    "flashKB": 32,
+    "name": "NUC230SC2AN",
+    "ramKB": 8
+  },
+  "0x00023035": {
+    "flashKB": 32,
+    "name": "NUC230SC1AN",
+    "ramKB": 4
+  },
+  "0x00024000": {
+    "flashKB": 128,
+    "name": "NUC240LE3AN",
+    "ramKB": 16
+  },
+  "0x00024004": {
+    "flashKB": 64,
+    "name": "NUC240LD2AN",
+    "ramKB": 8
+  },
+  "0x00024007": {
+    "flashKB": 32,
+    "name": "NUC240LC2AN",
+    "ramKB": 8
+  },
+  "0x00024018": {
+    "flashKB": 128,
+    "name": "NUC240VE3AN",
+    "ramKB": 16
+  },
+  "0x00024027": {
+    "flashKB": 128,
+    "name": "NUC240SE3AN",
+    "ramKB": 16
+  },
+  "0x00024031": {
+    "flashKB": 64,
+    "name": "NUC240SD2AN",
+    "ramKB": 8
+  },
+  "0x00024034": {
+    "flashKB": 32,
+    "name": "NUC240SC2AN",
+    "ramKB": 8
+  },
+  "0x00024035": {
+    "flashKB": 32,
+    "name": "NUC240SC1AN",
+    "ramKB": 4
+  },
+  "0x00040001": {
+    "flashKB": 512,
+    "name": "NUC400JI8AE",
+    "ramKB": 64
+  },
+  "0x00040002": {
+    "flashKB": 384,
+    "name": "NUC400JH8AE",
+    "ramKB": 64
+  },
+  "0x00040003": {
+    "flashKB": 256,
+    "name": "NUC400JG8AE",
+    "ramKB": 64
+  },
+  "0x00040004": {
+    "flashKB": 512,
+    "name": "NUC400KI8AE",
+    "ramKB": 64
+  },
+  "0x00040005": {
+    "flashKB": 384,
+    "name": "NUC400KH8AE",
+    "ramKB": 64
+  },
+  "0x00040006": {
+    "flashKB": 256,
+    "name": "NUC400KG7AE",
+    "ramKB": 48
+  },
+  "0x00040007": {
+    "flashKB": 512,
+    "name": "NUC400VI8AE",
+    "ramKB": 64
+  },
+  "0x00040008": {
+    "flashKB": 384,
+    "name": "NUC400VH8AE",
+    "ramKB": 64
+  },
+  "0x00040009": {
+    "flashKB": 256,
+    "name": "NUC400VG7AE",
+    "ramKB": 48
+  },
+  "0x00040010": {
+    "flashKB": 512,
+    "name": "NUC400RI8AE",
+    "ramKB": 64
+  },
+  "0x00040011": {
+    "flashKB": 384,
+    "name": "NUC400RH8AE",
+    "ramKB": 64
+  },
+  "0x00040012": {
+    "flashKB": 256,
+    "name": "NUC400RG7AE",
+    "ramKB": 48
+  },
+  "0x00041001": {
+    "flashKB": 512,
+    "name": "NUC410JI8AE",
+    "ramKB": 64
+  },
+  "0x00041002": {
+    "flashKB": 384,
+    "name": "NUC410JH8AE",
+    "ramKB": 64
+  },
+  "0x00041003": {
+    "flashKB": 256,
+    "name": "NUC410JG8AE",
+    "ramKB": 64
+  },
+  "0x00041004": {
+    "flashKB": 512,
+    "name": "NUC410KI8AE",
+    "ramKB": 64
+  },
+  "0x00041005": {
+    "flashKB": 384,
+    "name": "NUC410KH8AE",
+    "ramKB": 64
+  },
+  "0x00041006": {
+    "flashKB": 256,
+    "name": "NUC410KG8AE",
+    "ramKB": 64
+  },
+  "0x00041007": {
+    "flashKB": 512,
+    "name": "NUC410VI8AE",
+    "ramKB": 64
+  },
+  "0x00041008": {
+    "flashKB": 384,
+    "name": "NUC410VH8AE",
+    "ramKB": 64
+  },
+  "0x00041009": {
+    "flashKB": 256,
+    "name": "NUC410VG8AE",
+    "ramKB": 64
+  },
+  "0x00041010": {
+    "flashKB": 512,
+    "name": "NUC410RI8AE",
+    "ramKB": 64
+  },
+  "0x00041011": {
+    "flashKB": 384,
+    "name": "NUC410RH8AE",
+    "ramKB": 64
+  },
+  "0x00041012": {
+    "flashKB": 256,
+    "name": "NUC410RG8AE",
+    "ramKB": 64
+  },
+  "0x00042201": {
+    "flashKB": 512,
+    "name": "NUC422JI8AE",
+    "ramKB": 64
+  },
+  "0x00042202": {
+    "flashKB": 384,
+    "name": "NUC422JH8AE",
+    "ramKB": 64
+  },
+  "0x00042203": {
+    "flashKB": 256,
+    "name": "NUC422JG8AE",
+    "ramKB": 64
+  },
+  "0x00042204": {
+    "flashKB": 512,
+    "name": "NUC422KI8AE",
+    "ramKB": 64
+  },
+  "0x00042205": {
+    "flashKB": 384,
+    "name": "NUC422KH8AE",
+    "ramKB": 64
+  },
+  "0x00042206": {
+    "flashKB": 256,
+    "name": "NUC422KG7AE",
+    "ramKB": 48
+  },
+  "0x00042207": {
+    "flashKB": 512,
+    "name": "NUC422VI8AE",
+    "ramKB": 64
+  },
+  "0x00042208": {
+    "flashKB": 384,
+    "name": "NUC422VH8AE",
+    "ramKB": 64
+  },
+  "0x00042209": {
+    "flashKB": 256,
+    "name": "NUC422VG7AE",
+    "ramKB": 48
+  },
+  "0x00042210": {
+    "flashKB": 512,
+    "name": "NUC422RI8AE",
+    "ramKB": 64
+  },
+  "0x00042211": {
+    "flashKB": 384,
+    "name": "NUC422RH8AE",
+    "ramKB": 64
+  },
+  "0x00042212": {
+    "flashKB": 256,
+    "name": "NUC422RG7AE",
+    "ramKB": 48
+  },
+  "0x00043001": {
+    "flashKB": 512,
+    "name": "NUC430JI8AE",
+    "ramKB": 64
+  },
+  "0x00043002": {
+    "flashKB": 384,
+    "name": "NUC430JH8AE",
+    "ramKB": 64
+  },
+  "0x00043003": {
+    "flashKB": 256,
+    "name": "NUC430JG8AE",
+    "ramKB": 64
+  },
+  "0x00043004": {
+    "flashKB": 512,
+    "name": "NUC430KI8AE",
+    "ramKB": 64
+  },
+  "0x00043005": {
+    "flashKB": 384,
+    "name": "NUC430KH8AE",
+    "ramKB": 64
+  },
+  "0x00043006": {
+    "flashKB": 512,
+    "name": "NUC430KG7AE",
+    "ramKB": 48
+  },
+  "0x00043007": {
+    "flashKB": 512,
+    "name": "NUC430VI8AE",
+    "ramKB": 64
+  },
+  "0x00043008": {
+    "flashKB": 384,
+    "name": "NUC430VH8AE",
+    "ramKB": 64
+  },
+  "0x00043009": {
+    "flashKB": 512,
+    "name": "NUC430VG7AE",
+    "ramKB": 48
+  },
+  "0x00043010": {
+    "flashKB": 512,
+    "name": "NUC430RI8AE",
+    "ramKB": 64
+  },
+  "0x00043011": {
+    "flashKB": 384,
+    "name": "NUC430RH8AE",
+    "ramKB": 64
+  },
+  "0x00043012": {
+    "flashKB": 256,
+    "name": "NUC430RG7AE",
+    "ramKB": 48
+  },
+  "0x00044201": {
+    "flashKB": 512,
+    "name": "NUC442JI8AE",
+    "ramKB": 64
+  },
+  "0x00044202": {
+    "flashKB": 384,
+    "name": "NUC442JH8AE",
+    "ramKB": 64
+  },
+  "0x00044203": {
+    "flashKB": 256,
+    "name": "NUC442JG8AE",
+    "ramKB": 64
+  },
+  "0x00044204": {
+    "flashKB": 512,
+    "name": "NUC442KI8AE",
+    "ramKB": 64
+  },
+  "0x00044205": {
+    "flashKB": 384,
+    "name": "NUC442KH8AE",
+    "ramKB": 64
+  },
+  "0x00044206": {
+    "flashKB": 256,
+    "name": "NUC442KG7AE",
+    "ramKB": 48
+  },
+  "0x00044207": {
+    "flashKB": 512,
+    "name": "NUC442VI8AE",
+    "ramKB": 64
+  },
+  "0x00044208": {
+    "flashKB": 384,
+    "name": "NUC442VH8AE",
+    "ramKB": 64
+  },
+  "0x00044209": {
+    "flashKB": 256,
+    "name": "NUC442VG7AE",
+    "ramKB": 48
+  },
+  "0x00044210": {
+    "flashKB": 512,
+    "name": "NUC442RI8AE",
+    "ramKB": 64
+  },
+  "0x00044211": {
+    "flashKB": 384,
+    "name": "NUC442RH8AE",
+    "ramKB": 64
+  },
+  "0x00044212": {
+    "flashKB": 256,
+    "name": "NUC442RG7AE",
+    "ramKB": 48
+  },
+  "0x00045201": {
+    "flashKB": 512,
+    "name": "NUC452JI8AE",
+    "ramKB": 64
+  },
+  "0x00045202": {
+    "flashKB": 384,
+    "name": "NUC452JH8AE",
+    "ramKB": 64
+  },
+  "0x00045203": {
+    "flashKB": 256,
+    "name": "NUC452JG8AE",
+    "ramKB": 64
+  },
+  "0x00045204": {
+    "flashKB": 512,
+    "name": "NUC452KI8AE",
+    "ramKB": 64
+  },
+  "0x00045205": {
+    "flashKB": 384,
+    "name": "NUC452KH8AE",
+    "ramKB": 64
+  },
+  "0x00045206": {
+    "flashKB": 256,
+    "name": "NUC452KG8AE",
+    "ramKB": 64
+  },
+  "0x00045207": {
+    "flashKB": 512,
+    "name": "NUC452VI8AE",
+    "ramKB": 64
+  },
+  "0x00045208": {
+    "flashKB": 384,
+    "name": "NUC452VH8AE",
+    "ramKB": 64
+  },
+  "0x00045209": {
+    "flashKB": 256,
+    "name": "NUC452VG8AE",
+    "ramKB": 64
+  },
+  "0x00046001": {
+    "flashKB": 512,
+    "name": "NUC460JI8AE",
+    "ramKB": 64
+  },
+  "0x00046002": {
+    "flashKB": 384,
+    "name": "NUC460JH8AE",
+    "ramKB": 64
+  },
+  "0x00046003": {
+    "flashKB": 256,
+    "name": "NUC460JG8AE",
+    "ramKB": 64
+  },
+  "0x00046004": {
+    "flashKB": 512,
+    "name": "NUC460KI8AE",
+    "ramKB": 64
+  },
+  "0x00046005": {
+    "flashKB": 384,
+    "name": "NUC460KH8AE",
+    "ramKB": 64
+  },
+  "0x00046006": {
+    "flashKB": 256,
+    "name": "NUC460KG8AE",
+    "ramKB": 64
+  },
+  "0x00046007": {
+    "flashKB": 512,
+    "name": "NUC460VI8AE",
+    "ramKB": 64
+  },
+  "0x00046008": {
+    "flashKB": 384,
+    "name": "NUC460VH8AE",
+    "ramKB": 64
+  },
+  "0x00046009": {
+    "flashKB": 256,
+    "name": "NUC460VG8AE",
+    "ramKB": 64
+  },
+  "0x00046010": {
+    "flashKB": 512,
+    "name": "NUC460RI8AE",
+    "ramKB": 64
+  },
+  "0x00046011": {
+    "flashKB": 384,
+    "name": "NUC460RH8AE",
+    "ramKB": 64
+  },
+  "0x00046012": {
+    "flashKB": 256,
+    "name": "NUC460RG8AE",
+    "ramKB": 64
+  },
+  "0x00047201": {
+    "flashKB": 512,
+    "name": "NUC472HI8AE",
+    "ramKB": 64
+  },
+  "0x00047202": {
+    "flashKB": 384,
+    "name": "NUC472HH8AE",
+    "ramKB": 64
+  },
+  "0x00047203": {
+    "flashKB": 256,
+    "name": "NUC472HG8AE",
+    "ramKB": 64
+  },
+  "0x00047204": {
+    "flashKB": 512,
+    "name": "NUC472JI8AE",
+    "ramKB": 64
+  },
+  "0x00047205": {
+    "flashKB": 384,
+    "name": "NUC472JH8AE",
+    "ramKB": 64
+  },
+  "0x00047206": {
+    "flashKB": 256,
+    "name": "NUC472JG8AE",
+    "ramKB": 64
+  },
+  "0x00047207": {
+    "flashKB": 512,
+    "name": "NUC472KI8AE",
+    "ramKB": 64
+  },
+  "0x00047208": {
+    "flashKB": 384,
+    "name": "NUC472KH8AE",
+    "ramKB": 64
+  },
+  "0x00047209": {
+    "flashKB": 256,
+    "name": "NUC472KG8AE",
+    "ramKB": 64
+  },
+  "0x00047210": {
+    "flashKB": 512,
+    "name": "NUC472VI8AE",
+    "ramKB": 64
+  },
+  "0x00047211": {
+    "flashKB": 384,
+    "name": "NUC472VH8AE",
+    "ramKB": 64
+  },
+  "0x00047212": {
+    "flashKB": 256,
+    "name": "NUC472VG8AE",
+    "ramKB": 64
+  },
+  "0x00063202": {
+    "flashKB": 384,
+    "name": "MT632RH7AE",
+    "ramKB": 48
+  },
+  "0x00063203": {
+    "flashKB": 256,
+    "name": "MT632RG6AE",
+    "ramKB": 32
+  },
+  "0x00063402": {
+    "flashKB": 384,
+    "name": "MT634VH7AE",
+    "ramKB": 48
+  },
+  "0x00063403": {
+    "flashKB": 256,
+    "name": "MT634VG6AE",
+    "ramKB": 32
+  },
+  "0x00064201": {
+    "flashKB": 512,
+    "name": "MT642VI8AE",
+    "ramKB": 64
+  },
+  "0x00064202": {
+    "flashKB": 384,
+    "name": "MT642VH7AE",
+    "ramKB": 48
+  },
+  "0x00064203": {
+    "flashKB": 256,
+    "name": "MT642VG6AE",
+    "ramKB": 32
+  },
+  "0x00064401": {
+    "flashKB": 512,
+    "name": "MT644JI8AE",
+    "ramKB": 64
+  },
+  "0x00064402": {
+    "flashKB": 384,
+    "name": "MT644JH7AE",
+    "ramKB": 48
+  },
+  "0x00064403": {
+    "flashKB": 256,
+    "name": "MT644JG6AE",
+    "ramKB": 32
+  },
+  "0x00100000": {
+    "flashKB": 64,
+    "name": "N512DC4",
+    "ramKB": 16
+  },
+  "0x00100001": {
+    "flashKB": 64,
+    "name": "N512LC4",
+    "ramKB": 16
+  },
+  "0x00100003": {
+    "flashKB": 64,
+    "name": "N512MC4",
+    "ramKB": 16
+  },
+  "0x00100005": {
+    "flashKB": 64,
+    "name": "N512SC4",
+    "ramKB": 16
+  },
+  "0x00100008": {
+    "flashKB": 128,
+    "name": "N512VD4",
+    "ramKB": 16
+  },
+  "0x00100009": {
+    "flashKB": 128,
+    "name": "N512MD4",
+    "ramKB": 16
+  },
+  "0x00100010": {
+    "flashKB": 128,
+    "name": "N512SD4",
+    "ramKB": 16
+  },
+  "0x00110000": {
+    "flashKB": 256,
+    "name": "NANO100VF3AN",
+    "ramKB": 16
+  },
+  "0x00110001": {
+    "flashKB": 256,
+    "name": "NANO100VF2AN",
+    "ramKB": 8
+  },
+  "0x00110002": {
+    "flashKB": 256,
+    "name": "NANO100RF3AN",
+    "ramKB": 16
+  },
+  "0x00110003": {
+    "flashKB": 256,
+    "name": "NANO100RF2AN",
+    "ramKB": 8
+  },
+  "0x00110004": {
+    "flashKB": 256,
+    "name": "NANO100LF3AN",
+    "ramKB": 16
+  },
+  "0x00110005": {
+    "flashKB": 256,
+    "name": "NANO100LF2AN",
+    "ramKB": 8
+  },
+  "0x00110006": {
+    "flashKB": 128,
+    "name": "NANO100VE3AN",
+    "ramKB": 16
+  },
+  "0x00110007": {
+    "flashKB": 128,
+    "name": "NANO100VE2AN",
+    "ramKB": 8
+  },
+  "0x00110008": {
+    "flashKB": 128,
+    "name": "NANO100RE3AN",
+    "ramKB": 16
+  },
+  "0x00110009": {
+    "flashKB": 128,
+    "name": "NANO100RE2AN",
+    "ramKB": 8
+  },
+  "0x00110010": {
+    "flashKB": 128,
+    "name": "NANO100LE3AN",
+    "ramKB": 16
+  },
+  "0x00110011": {
+    "flashKB": 128,
+    "name": "NANO100LE2AN",
+    "ramKB": 8
+  },
+  "0x00110012": {
+    "flashKB": 64,
+    "name": "NANO100VD3AN",
+    "ramKB": 16
+  },
+  "0x00110013": {
+    "flashKB": 64,
+    "name": "NANO100VD2AN",
+    "ramKB": 8
+  },
+  "0x00110014": {
+    "flashKB": 64,
+    "name": "NANO100VD1AN",
+    "ramKB": 4
+  },
+  "0x00110015": {
+    "flashKB": 64,
+    "name": "NANO100RD3AN",
+    "ramKB": 16
+  },
+  "0x00110016": {
+    "flashKB": 64,
+    "name": "NANO100RD2AN",
+    "ramKB": 8
+  },
+  "0x00110017": {
+    "flashKB": 64,
+    "name": "NANO100RD1AN",
+    "ramKB": 4
+  },
+  "0x00110018": {
+    "flashKB": 64,
+    "name": "NANO100LD3AN",
+    "ramKB": 16
+  },
+  "0x00110019": {
+    "flashKB": 64,
+    "name": "NANO100LD2AN",
+    "ramKB": 8
+  },
+  "0x00110020": {
+    "flashKB": 64,
+    "name": "NANO100LD1AN",
+    "ramKB": 4
+  },
+  "0x00110021": {
+    "flashKB": 32,
+    "name": "NANO100VC2AN",
+    "ramKB": 8
+  },
+  "0x00110022": {
+    "flashKB": 32,
+    "name": "NANO100VC1AN",
+    "ramKB": 4
+  },
+  "0x00110023": {
+    "flashKB": 32,
+    "name": "NANO100RC2AN",
+    "ramKB": 8
+  },
+  "0x00110024": {
+    "flashKB": 32,
+    "name": "NANO100RC1AN",
+    "ramKB": 4
+  },
+  "0x00110025": {
+    "flashKB": 32,
+    "name": "NANO100LC2AN",
+    "ramKB": 8
+  },
+  "0x00110026": {
+    "flashKB": 32,
+    "name": "NANO100LC1AN",
+    "ramKB": 4
+  },
+  "0x00110027": {
+    "flashKB": 16,
+    "name": "NANO100VB1AN",
+    "ramKB": 4
+  },
+  "0x00110028": {
+    "flashKB": 16,
+    "name": "NANO100VB0AN",
+    "ramKB": 2
+  },
+  "0x00110029": {
+    "flashKB": 16,
+    "name": "NANO100RB1AN",
+    "ramKB": 4
+  },
+  "0x00110030": {
+    "flashKB": 128,
+    "name": "NANO100KE3BN",
+    "ramKB": 16
+  },
+  "0x00110031": {
+    "flashKB": 128,
+    "name": "NANO100KE2BN",
+    "ramKB": 8
+  },
+  "0x00110032": {
+    "flashKB": 128,
+    "name": "NANO100VE3BN",
+    "ramKB": 16
+  },
+  "0x00110033": {
+    "flashKB": 128,
+    "name": "NANO100VE2BN",
+    "ramKB": 8
+  },
+  "0x00110034": {
+    "flashKB": 128,
+    "name": "NANO100SE3BN",
+    "ramKB": 16
+  },
+  "0x00110035": {
+    "flashKB": 128,
+    "name": "NANO100SE2BN",
+    "ramKB": 8
+  },
+  "0x00110036": {
+    "flashKB": 128,
+    "name": "NANO100LE3BN",
+    "ramKB": 16
+  },
+  "0x00110037": {
+    "flashKB": 128,
+    "name": "NANO100LE2BN",
+    "ramKB": 8
+  },
+  "0x00110038": {
+    "flashKB": 64,
+    "name": "NANO100KD3BN",
+    "ramKB": 16
+  },
+  "0x00110039": {
+    "flashKB": 64,
+    "name": "NANO100KD2BN",
+    "ramKB": 8
+  },
+  "0x0011003a": {
+    "flashKB": 64,
+    "name": "NANO100VD3BN",
+    "ramKB": 16
+  },
+  "0x0011003b": {
+    "flashKB": 64,
+    "name": "NANO100VD2BN",
+    "ramKB": 8
+  },
+  "0x0011003c": {
+    "flashKB": 64,
+    "name": "NANO100SD3BN",
+    "ramKB": 16
+  },
+  "0x0011003d": {
+    "flashKB": 64,
+    "name": "NANO100SD2BN",
+    "ramKB": 8
+  },
+  "0x0011003e": {
+    "flashKB": 64,
+    "name": "NANO100LD3BN",
+    "ramKB": 16
+  },
+  "0x0011003f": {
+    "flashKB": 64,
+    "name": "NANO100LD2BN",
+    "ramKB": 8
+  },
+  "0x00110040": {
+    "flashKB": 32,
+    "name": "NANO100KC2BN",
+    "ramKB": 8
+  },
+  "0x00110041": {
+    "flashKB": 32,
+    "name": "NANO100VC2BN",
+    "ramKB": 8
+  },
+  "0x00110042": {
+    "flashKB": 32,
+    "name": "NANO100SC2BN",
+    "ramKB": 8
+  },
+  "0x00110043": {
+    "flashKB": 32,
+    "name": "NANO100LC2BN",
+    "ramKB": 8
+  },
+  "0x00110201": {
+    "flashKB": 16,
+    "name": "NANO102ZB0AN",
+    "ramKB": 2
+  },
+  "0x00110202": {
+    "flashKB": 16,
+    "name": "NANO102ZB1AN",
+    "ramKB": 4
+  },
+  "0x00110203": {
+    "flashKB": 32,
+    "name": "NANO102ZC1AN",
+    "ramKB": 4
+  },
+  "0x00110204": {
+    "flashKB": 32,
+    "name": "NANO102ZC2AN",
+    "ramKB": 8
+  },
+  "0x00110205": {
+    "flashKB": 16,
+    "name": "NANO102LB0AN",
+    "ramKB": 2
+  },
+  "0x00110206": {
+    "flashKB": 16,
+    "name": "NANO102LB1AN",
+    "ramKB": 4
+  },
+  "0x00110207": {
+    "flashKB": 32,
+    "name": "NANO102LC1AN",
+    "ramKB": 4
+  },
+  "0x00110208": {
+    "flashKB": 32,
+    "name": "NANO102LC2AN",
+    "ramKB": 8
+  },
+  "0x00110209": {
+    "flashKB": 16,
+    "name": "NANO102SB0AN",
+    "ramKB": 2
+  },
+  "0x00110210": {
+    "flashKB": 16,
+    "name": "NANO102SB1AN",
+    "ramKB": 4
+  },
+  "0x00110211": {
+    "flashKB": 32,
+    "name": "NANO102SC1AN",
+    "ramKB": 4
+  },
+  "0x00110212": {
+    "flashKB": 32,
+    "name": "NANO102SC2AN",
+    "ramKB": 8
+  },
+  "0x00111000": {
+    "flashKB": 256,
+    "name": "NANO110VF3AN",
+    "ramKB": 16
+  },
+  "0x00111001": {
+    "flashKB": 256,
+    "name": "NANO110VF2AN",
+    "ramKB": 8
+  },
+  "0x00111002": {
+    "flashKB": 256,
+    "name": "NANO110RF3AN",
+    "ramKB": 16
+  },
+  "0x00111003": {
+    "flashKB": 256,
+    "name": "NANO110RF2AN",
+    "ramKB": 8
+  },
+  "0x00111006": {
+    "flashKB": 128,
+    "name": "NANO110VE3AN",
+    "ramKB": 16
+  },
+  "0x00111007": {
+    "flashKB": 128,
+    "name": "NANO110VE2AN",
+    "ramKB": 8
+  },
+  "0x00111008": {
+    "flashKB": 128,
+    "name": "NANO110RE3AN",
+    "ramKB": 16
+  },
+  "0x00111009": {
+    "flashKB": 128,
+    "name": "NANO110RE2AN",
+    "ramKB": 8
+  },
+  "0x00111012": {
+    "flashKB": 64,
+    "name": "NANO110VD3AN",
+    "ramKB": 16
+  },
+  "0x00111013": {
+    "flashKB": 64,
+    "name": "NANO110VD2AN",
+    "ramKB": 8
+  },
+  "0x00111014": {
+    "flashKB": 64,
+    "name": "NANO110VD1AN",
+    "ramKB": 4
+  },
+  "0x00111015": {
+    "flashKB": 64,
+    "name": "NANO110RD3AN",
+    "ramKB": 16
+  },
+  "0x00111016": {
+    "flashKB": 64,
+    "name": "NANO110RD2AN",
+    "ramKB": 8
+  },
+  "0x00111017": {
+    "flashKB": 64,
+    "name": "NANO110RD1AN",
+    "ramKB": 4
+  },
+  "0x00111021": {
+    "flashKB": 32,
+    "name": "NANO110VC2AN",
+    "ramKB": 8
+  },
+  "0x00111022": {
+    "flashKB": 32,
+    "name": "NANO110VC1AN",
+    "ramKB": 4
+  },
+  "0x00111023": {
+    "flashKB": 32,
+    "name": "NANO110SC2AN",
+    "ramKB": 8
+  },
+  "0x00111024": {
+    "flashKB": 32,
+    "name": "NANO110SC1AN",
+    "ramKB": 4
+  },
+  "0x00111030": {
+    "flashKB": 128,
+    "name": "NANO110KE3BN",
+    "ramKB": 16
+  },
+  "0x00111031": {
+    "flashKB": 128,
+    "name": "NANO110KE2BN",
+    "ramKB": 8
+  },
+  "0x00111032": {
+    "flashKB": 128,
+    "name": "NANO110VE3BN",
+    "ramKB": 16
+  },
+  "0x00111033": {
+    "flashKB": 128,
+    "name": "NANO110VE2BN",
+    "ramKB": 8
+  },
+  "0x00111034": {
+    "flashKB": 128,
+    "name": "NANO110SE3BN",
+    "ramKB": 16
+  },
+  "0x00111035": {
+    "flashKB": 128,
+    "name": "NANO110SE2BN",
+    "ramKB": 8
+  },
+  "0x00111036": {
+    "flashKB": 128,
+    "name": "TX110VE3BN",
+    "ramKB": 16
+  },
+  "0x00111038": {
+    "flashKB": 64,
+    "name": "NANO110KD3BN",
+    "ramKB": 16
+  },
+  "0x00111039": {
+    "flashKB": 64,
+    "name": "NANO110KD2BN",
+    "ramKB": 8
+  },
+  "0x0011103a": {
+    "flashKB": 64,
+    "name": "NANO110VD3BN",
+    "ramKB": 16
+  },
+  "0x0011103b": {
+    "flashKB": 64,
+    "name": "NANO110VD2BN",
+    "ramKB": 8
+  },
+  "0x0011103c": {
+    "flashKB": 64,
+    "name": "NANO110SD3BN",
+    "ramKB": 16
+  },
+  "0x0011103d": {
+    "flashKB": 64,
+    "name": "NANO110SD2BN",
+    "ramKB": 8
+  },
+  "0x00111040": {
+    "flashKB": 32,
+    "name": "NANO110KC2BN",
+    "ramKB": 8
+  },
+  "0x00111041": {
+    "flashKB": 32,
+    "name": "NANO110VC2BN",
+    "ramKB": 8
+  },
+  "0x00111042": {
+    "flashKB": 32,
+    "name": "NANO110SC2BN",
+    "ramKB": 8
+  },
+  "0x00111043": {
+    "flashKB": 32,
+    "name": "NANO110RC2BN",
+    "ramKB": 8
+  },
+  "0x00111045": {
+    "flashKB": 64,
+    "name": "NANO110RD3BN",
+    "ramKB": 16
+  },
+  "0x00111201": {
+    "flashKB": 16,
+    "name": "NANO112LB0AN",
+    "ramKB": 2
+  },
+  "0x00111202": {
+    "flashKB": 16,
+    "name": "NANO112LB1AN",
+    "ramKB": 4
+  },
+  "0x00111203": {
+    "flashKB": 32,
+    "name": "NANO112LC1AN",
+    "ramKB": 4
+  },
+  "0x00111204": {
+    "flashKB": 32,
+    "name": "NANO112LC2AN",
+    "ramKB": 8
+  },
+  "0x00111205": {
+    "flashKB": 16,
+    "name": "NANO112SB0AN",
+    "ramKB": 2
+  },
+  "0x00111206": {
+    "flashKB": 16,
+    "name": "NANO112SB1AN",
+    "ramKB": 4
+  },
+  "0x00111207": {
+    "flashKB": 32,
+    "name": "NANO112SC1AN",
+    "ramKB": 4
+  },
+  "0x00111208": {
+    "flashKB": 32,
+    "name": "NANO112SC2AN",
+    "ramKB": 8
+  },
+  "0x00111209": {
+    "flashKB": 16,
+    "name": "NANO112RB0AN",
+    "ramKB": 2
+  },
+  "0x00111210": {
+    "flashKB": 16,
+    "name": "NANO112RB1AN",
+    "ramKB": 4
+  },
+  "0x00111211": {
+    "flashKB": 32,
+    "name": "NANO112RC1AN",
+    "ramKB": 4
+  },
+  "0x00111212": {
+    "flashKB": 32,
+    "name": "NANO112RC2AN",
+    "ramKB": 8
+  },
+  "0x00111213": {
+    "flashKB": 16,
+    "name": "NANO112VB0AN",
+    "ramKB": 2
+  },
+  "0x00111214": {
+    "flashKB": 16,
+    "name": "NANO112VB1AN",
+    "ramKB": 4
+  },
+  "0x00111215": {
+    "flashKB": 32,
+    "name": "NANO112VC1AN",
+    "ramKB": 4
+  },
+  "0x00111216": {
+    "flashKB": 32,
+    "name": "NANO112VC2AN",
+    "ramKB": 8
+  },
+  "0x00112000": {
+    "flashKB": 256,
+    "name": "NANO120VF3AN",
+    "ramKB": 32
+  },
+  "0x00112001": {
+    "flashKB": 256,
+    "name": "NANO120VF2AN",
+    "ramKB": 16
+  },
+  "0x00112002": {
+    "flashKB": 256,
+    "name": "NANO120RF3AN",
+    "ramKB": 32
+  },
+  "0x00112003": {
+    "flashKB": 256,
+    "name": "NANO120RF2AN",
+    "ramKB": 16
+  },
+  "0x00112004": {
+    "flashKB": 256,
+    "name": "NANO120LF3AN",
+    "ramKB": 32
+  },
+  "0x00112005": {
+    "flashKB": 256,
+    "name": "NANO120LF2AN",
+    "ramKB": 16
+  },
+  "0x00112006": {
+    "flashKB": 128,
+    "name": "NANO120VE3AN",
+    "ramKB": 16
+  },
+  "0x00112007": {
+    "flashKB": 128,
+    "name": "NANO120VE2AN",
+    "ramKB": 8
+  },
+  "0x00112008": {
+    "flashKB": 128,
+    "name": "NANO120RE3AN",
+    "ramKB": 16
+  },
+  "0x00112009": {
+    "flashKB": 128,
+    "name": "NANO120RE2AN",
+    "ramKB": 8
+  },
+  "0x00112010": {
+    "flashKB": 128,
+    "name": "NANO120LE3AN",
+    "ramKB": 16
+  },
+  "0x00112011": {
+    "flashKB": 128,
+    "name": "NANO120LE2AN",
+    "ramKB": 8
+  },
+  "0x00112012": {
+    "flashKB": 64,
+    "name": "NANO120VD3AN",
+    "ramKB": 16
+  },
+  "0x00112013": {
+    "flashKB": 64,
+    "name": "NANO120VD2AN",
+    "ramKB": 8
+  },
+  "0x00112014": {
+    "flashKB": 64,
+    "name": "NANO120VD1AN",
+    "ramKB": 4
+  },
+  "0x00112015": {
+    "flashKB": 64,
+    "name": "NANO120SD3AN",
+    "ramKB": 16
+  },
+  "0x00112016": {
+    "flashKB": 64,
+    "name": "NANO120SD2AN",
+    "ramKB": 8
+  },
+  "0x00112017": {
+    "flashKB": 64,
+    "name": "NANO120SD1AN",
+    "ramKB": 4
+  },
+  "0x00112018": {
+    "flashKB": 64,
+    "name": "NANO120LD3AN",
+    "ramKB": 16
+  },
+  "0x00112019": {
+    "flashKB": 64,
+    "name": "NANO120LD2AN",
+    "ramKB": 8
+  },
+  "0x00112020": {
+    "flashKB": 64,
+    "name": "NANO120LD1AN",
+    "ramKB": 4
+  },
+  "0x00112021": {
+    "flashKB": 32,
+    "name": "NANO120VC2AN",
+    "ramKB": 8
+  },
+  "0x00112022": {
+    "flashKB": 32,
+    "name": "NANO120VC1AN",
+    "ramKB": 4
+  },
+  "0x00112023": {
+    "flashKB": 32,
+    "name": "NANO120SC2AN",
+    "ramKB": 8
+  },
+  "0x00112024": {
+    "flashKB": 32,
+    "name": "NANO120SC1AN",
+    "ramKB": 4
+  },
+  "0x00112025": {
+    "flashKB": 32,
+    "name": "NANO120LC2AN",
+    "ramKB": 8
+  },
+  "0x00112026": {
+    "flashKB": 32,
+    "name": "NANO120LC1AN",
+    "ramKB": 4
+  },
+  "0x00112030": {
+    "flashKB": 128,
+    "name": "NANO120KE3BN",
+    "ramKB": 16
+  },
+  "0x00112031": {
+    "flashKB": 128,
+    "name": "NANO120KE2BN",
+    "ramKB": 8
+  },
+  "0x00112032": {
+    "flashKB": 128,
+    "name": "NANO120VE3BN",
+    "ramKB": 16
+  },
+  "0x00112033": {
+    "flashKB": 128,
+    "name": "NANO120VE2BN",
+    "ramKB": 8
+  },
+  "0x00112034": {
+    "flashKB": 128,
+    "name": "NANO120SE3BN",
+    "ramKB": 16
+  },
+  "0x00112035": {
+    "flashKB": 128,
+    "name": "NANO120SE2BN",
+    "ramKB": 8
+  },
+  "0x00112036": {
+    "flashKB": 128,
+    "name": "NANO120LE3BN",
+    "ramKB": 16
+  },
+  "0x00112037": {
+    "flashKB": 128,
+    "name": "NANO120LE2BN",
+    "ramKB": 8
+  },
+  "0x00112038": {
+    "flashKB": 64,
+    "name": "NANO120KD3BN",
+    "ramKB": 16
+  },
+  "0x00112039": {
+    "flashKB": 64,
+    "name": "NANO120KD2BN",
+    "ramKB": 8
+  },
+  "0x0011203a": {
+    "flashKB": 64,
+    "name": "NANO120VD3BN",
+    "ramKB": 16
+  },
+  "0x0011203b": {
+    "flashKB": 64,
+    "name": "NANO120VD2BN",
+    "ramKB": 8
+  },
+  "0x0011203c": {
+    "flashKB": 64,
+    "name": "NANO120SD3BN",
+    "ramKB": 16
+  },
+  "0x0011203d": {
+    "flashKB": 64,
+    "name": "NANO120SD2BN",
+    "ramKB": 8
+  },
+  "0x0011203e": {
+    "flashKB": 64,
+    "name": "NANO120LD3BN",
+    "ramKB": 16
+  },
+  "0x0011203f": {
+    "flashKB": 64,
+    "name": "NANO120LD2BN",
+    "ramKB": 8
+  },
+  "0x00112040": {
+    "flashKB": 32,
+    "name": "NANO120KC2BN",
+    "ramKB": 8
+  },
+  "0x00112041": {
+    "flashKB": 32,
+    "name": "NANO120VC2BN",
+    "ramKB": 8
+  },
+  "0x00112042": {
+    "flashKB": 32,
+    "name": "NANO120SC2BN",
+    "ramKB": 8
+  },
+  "0x00112043": {
+    "flashKB": 32,
+    "name": "NANO120LC2BN",
+    "ramKB": 8
+  },
+  "0x00113000": {
+    "flashKB": 256,
+    "name": "NANO130VF3AN",
+    "ramKB": 32
+  },
+  "0x00113001": {
+    "flashKB": 256,
+    "name": "NANO130VF2AN",
+    "ramKB": 16
+  },
+  "0x00113002": {
+    "flashKB": 256,
+    "name": "NANO130SF3AN",
+    "ramKB": 32
+  },
+  "0x00113003": {
+    "flashKB": 256,
+    "name": "NANO130SF2AN",
+    "ramKB": 16
+  },
+  "0x00113006": {
+    "flashKB": 128,
+    "name": "NANO130VE3AN",
+    "ramKB": 16
+  },
+  "0x00113007": {
+    "flashKB": 128,
+    "name": "NANO130VE2AN",
+    "ramKB": 8
+  },
+  "0x00113008": {
+    "flashKB": 128,
+    "name": "NANO130SE3AN",
+    "ramKB": 16
+  },
+  "0x00113009": {
+    "flashKB": 128,
+    "name": "NANO130SE2AN",
+    "ramKB": 8
+  },
+  "0x00113012": {
+    "flashKB": 64,
+    "name": "NANO130VD3AN",
+    "ramKB": 16
+  },
+  "0x00113013": {
+    "flashKB": 64,
+    "name": "NANO130VD2AN",
+    "ramKB": 8
+  },
+  "0x00113014": {
+    "flashKB": 64,
+    "name": "NANO130VD1AN",
+    "ramKB": 4
+  },
+  "0x00113015": {
+    "flashKB": 64,
+    "name": "NANO130SD3AN",
+    "ramKB": 16
+  },
+  "0x00113016": {
+    "flashKB": 64,
+    "name": "NANO130SD2AN",
+    "ramKB": 8
+  },
+  "0x00113017": {
+    "flashKB": 64,
+    "name": "NANO130SD1AN",
+    "ramKB": 4
+  },
+  "0x00113021": {
+    "flashKB": 32,
+    "name": "NANO130VC2AN",
+    "ramKB": 8
+  },
+  "0x00113022": {
+    "flashKB": 32,
+    "name": "NANO130VC1AN",
+    "ramKB": 4
+  },
+  "0x00113023": {
+    "flashKB": 32,
+    "name": "NANO130SC2AN",
+    "ramKB": 8
+  },
+  "0x00113024": {
+    "flashKB": 32,
+    "name": "NANO130SC1AN",
+    "ramKB": 4
+  },
+  "0x00113030": {
+    "flashKB": 123,
+    "name": "NANO130KE3BN",
+    "ramKB": 16
+  },
+  "0x00113031": {
+    "flashKB": 123,
+    "name": "NANO130KE2BN",
+    "ramKB": 8
+  },
+  "0x00113032": {
+    "flashKB": 123,
+    "name": "NANO130VE3BN",
+    "ramKB": 16
+  },
+  "0x00113033": {
+    "flashKB": 123,
+    "name": "NANO130VE2BN",
+    "ramKB": 8
+  },
+  "0x00113034": {
+    "flashKB": 123,
+    "name": "NANO130SE3BN",
+    "ramKB": 16
+  },
+  "0x00113035": {
+    "flashKB": 123,
+    "name": "NANO130SE2BN",
+    "ramKB": 8
+  },
+  "0x00113038": {
+    "flashKB": 64,
+    "name": "NANO130KD3BN",
+    "ramKB": 16
+  },
+  "0x00113039": {
+    "flashKB": 64,
+    "name": "NANO130KD2BN",
+    "ramKB": 8
+  },
+  "0x0011303a": {
+    "flashKB": 64,
+    "name": "NANO130VD3BN",
+    "ramKB": 16
+  },
+  "0x0011303b": {
+    "flashKB": 64,
+    "name": "NANO130VD2BN",
+    "ramKB": 8
+  },
+  "0x0011303c": {
+    "flashKB": 64,
+    "name": "NANO130SD3BN",
+    "ramKB": 16
+  },
+  "0x0011303d": {
+    "flashKB": 64,
+    "name": "NANO130SD2BN",
+    "ramKB": 8
+  },
+  "0x00113040": {
+    "flashKB": 32,
+    "name": "NANO130KC2BN",
+    "ramKB": 8
+  },
+  "0x00113041": {
+    "flashKB": 32,
+    "name": "NANO130VC2BN",
+    "ramKB": 8
+  },
+  "0x00113042": {
+    "flashKB": 32,
+    "name": "NANO130SC2BN",
+    "ramKB": 8
+  },
+  "0x00205100": {
+    "flashKB": 4,
+    "name": "MINI51LAN",
+    "ramKB": 2
+  },
+  "0x00205101": {
+    "flashKB": 4,
+    "name": "MINI51QAN",
+    "ramKB": 2
+  },
+  "0x00205102": {
+    "flashKB": 4,
+    "name": "MINI51",
+    "ramKB": 2
+  },
+  "0x00205103": {
+    "flashKB": 4,
+    "name": "MINI51ZAN",
+    "ramKB": 2
+  },
+  "0x00205104": {
+    "flashKB": 4,
+    "name": "MINI51TAN",
+    "ramKB": 2
+  },
+  "0x00205200": {
+    "flashKB": 8,
+    "name": "MINI52LAN",
+    "ramKB": 2
+  },
+  "0x00205201": {
+    "flashKB": 8,
+    "name": "MINI52QAN",
+    "ramKB": 2
+  },
+  "0x00205202": {
+    "flashKB": 8,
+    "name": "MINI52",
+    "ramKB": 2
+  },
+  "0x00205203": {
+    "flashKB": 8,
+    "name": "MINI52ZAN",
+    "ramKB": 2
+  },
+  "0x00205204": {
+    "flashKB": 8,
+    "name": "MINI52TAN",
+    "ramKB": 2
+  },
+  "0x00205400": {
+    "flashKB": 16,
+    "name": "MINI54LAN",
+    "ramKB": 2
+  },
+  "0x00205401": {
+    "flashKB": 16,
+    "name": "MINI54QAN",
+    "ramKB": 2
+  },
+  "0x00205402": {
+    "flashKB": 16,
+    "name": "MINI54",
+    "ramKB": 2
+  },
+  "0x00205403": {
+    "flashKB": 16,
+    "name": "MINI54ZAN",
+    "ramKB": 2
+  },
+  "0x00205404": {
+    "flashKB": 16,
+    "name": "MINI54TAN",
+    "ramKB": 2
+  },
+  "0x00295415": {
+    "flashKB": 16,
+    "name": "NUC029FDE",
+    "ramKB": 2
+  },
+  "0x00295804": {
+    "flashKB": 32,
+    "name": "NUC029TAN",
+    "ramKB": 4
+  },
+  "0x00295a00": {
+    "flashKB": 64,
+    "name": "NUC029LAN",
+    "ramKB": 4
+  },
+  "0x00505100": {
+    "flashKB": 4,
+    "name": "Mini51XLAE",
+    "ramKB": 2
+  },
+  "0x00505102": {
+    "flashKB": 4,
+    "name": "Mini51XZAE",
+    "ramKB": 2
+  },
+  "0x00505200": {
+    "flashKB": 8,
+    "name": "Mini52XLAE",
+    "ramKB": 2
+  },
+  "0x00505203": {
+    "flashKB": 8,
+    "name": "Mini52XZAE",
+    "ramKB": 2
+  },
+  "0x00505400": {
+    "flashKB": 17.5,
+    "name": "Mini54XLAE",
+    "ramKB": 2
+  },
+  "0x00505403": {
+    "flashKB": 16,
+    "name": "Mini54XZAE",
+    "ramKB": 2
+  },
+  "0x00845000": {
+    "flashKB": 256,
+    "name": "M451MLG6AE",
+    "ramKB": 32
+  },
+  "0x00845001": {
+    "flashKB": 128,
+    "name": "M451MLE6AE",
+    "ramKB": 32
+  },
+  "0x00845020": {
+    "flashKB": 256,
+    "name": "M451MRG6AE",
+    "ramKB": 32
+  },
+  "0x00845021": {
+    "flashKB": 128,
+    "name": "M451MRE6AE",
+    "ramKB": 32
+  },
+  "0x00845100": {
+    "flashKB": 256,
+    "name": "M451LG6AE",
+    "ramKB": 32
+  },
+  "0x00845101": {
+    "flashKB": 128,
+    "name": "M451LE6AE",
+    "ramKB": 32
+  },
+  "0x00845120": {
+    "flashKB": 256,
+    "name": "M451RG6AE",
+    "ramKB": 32
+  },
+  "0x00845121": {
+    "flashKB": 128,
+    "name": "M451RE6AE",
+    "ramKB": 32
+  },
+  "0x00845130": {
+    "flashKB": 256,
+    "name": "M451VG6AE",
+    "ramKB": 32
+  },
+  "0x00845131": {
+    "flashKB": 128,
+    "name": "M451VE6AE",
+    "ramKB": 32
+  },
+  "0x00845200": {
+    "flashKB": 256,
+    "name": "M452LG6AE",
+    "ramKB": 32
+  },
+  "0x00845201": {
+    "flashKB": 128,
+    "name": "M452LE6AE",
+    "ramKB": 32
+  },
+  "0x00845220": {
+    "flashKB": 256,
+    "name": "M452RG6AE",
+    "ramKB": 32
+  },
+  "0x00845221": {
+    "flashKB": 128,
+    "name": "M452RE6AE",
+    "ramKB": 32
+  },
+  "0x00845230": {
+    "flashKB": 256,
+    "name": "M452VG6AE",
+    "ramKB": 32
+  },
+  "0x00845231": {
+    "flashKB": 128,
+    "name": "M452VE6AE",
+    "ramKB": 32
+  },
+  "0x00845300": {
+    "flashKB": 256,
+    "name": "M453LG6AE",
+    "ramKB": 32
+  },
+  "0x00845301": {
+    "flashKB": 128,
+    "name": "M453LE6AE",
+    "ramKB": 32
+  },
+  "0x00845320": {
+    "flashKB": 256,
+    "name": "M453RG6AE",
+    "ramKB": 32
+  },
+  "0x00845321": {
+    "flashKB": 128,
+    "name": "M453RE6AE",
+    "ramKB": 32
+  },
+  "0x00845330": {
+    "flashKB": 256,
+    "name": "M453VG6AE",
+    "ramKB": 32
+  },
+  "0x00845331": {
+    "flashKB": 128,
+    "name": "M453VE6AE",
+    "ramKB": 32
+  },
+  "0x00845700": {
+    "flashKB": 256,
+    "name": "M4LEDLG6AE",
+    "ramKB": 32
+  },
+  "0x00845701": {
+    "flashKB": 128,
+    "name": "M4LEDLE6AE",
+    "ramKB": 32
+  },
+  "0x00845720": {
+    "flashKB": 256,
+    "name": "M4LEDRG6AE",
+    "ramKB": 32
+  },
+  "0x00845721": {
+    "flashKB": 128,
+    "name": "M4LEDRE6AE",
+    "ramKB": 32
+  },
+  "0x00945000": {
+    "flashKB": 72,
+    "name": "M451MLD3AE",
+    "ramKB": 16
+  },
+  "0x00945001": {
+    "flashKB": 40,
+    "name": "M451MLC3AE",
+    "ramKB": 16
+  },
+  "0x00945010": {
+    "flashKB": 72,
+    "name": "M451MSD3AE",
+    "ramKB": 16
+  },
+  "0x00945011": {
+    "flashKB": 40,
+    "name": "M451MSC3AE",
+    "ramKB": 16
+  },
+  "0x00945100": {
+    "flashKB": 72,
+    "name": "M451LD3AE",
+    "ramKB": 16
+  },
+  "0x00945101": {
+    "flashKB": 40,
+    "name": "M451LC3AE",
+    "ramKB": 16
+  },
+  "0x00945120": {
+    "flashKB": 72,
+    "name": "M451RD3AE",
+    "ramKB": 16
+  },
+  "0x00945121": {
+    "flashKB": 40,
+    "name": "M451RC3AE",
+    "ramKB": 16
+  },
+  "0x00945200": {
+    "flashKB": 72,
+    "name": "M452LD3AE",
+    "ramKB": 16
+  },
+  "0x00945201": {
+    "flashKB": 40,
+    "name": "M452LC3AE",
+    "ramKB": 16
+  },
+  "0x00945220": {
+    "flashKB": 72,
+    "name": "M452RD3AE",
+    "ramKB": 16
+  },
+  "0x00945221": {
+    "flashKB": 40,
+    "name": "M452RC3AE",
+    "ramKB": 16
+  },
+  "0x00945300": {
+    "flashKB": 72,
+    "name": "M453LD3AE",
+    "ramKB": 16
+  },
+  "0x00945301": {
+    "flashKB": 40,
+    "name": "M453LC3AE",
+    "ramKB": 16
+  },
+  "0x00945320": {
+    "flashKB": 72,
+    "name": "M453RD3AE",
+    "ramKB": 16
+  },
+  "0x00945321": {
+    "flashKB": 40,
+    "name": "M453RC3AE",
+    "ramKB": 16
+  },
+  "0x00945330": {
+    "flashKB": 72,
+    "name": "M453VD3AE",
+    "ramKB": 16
+  },
+  "0x00945331": {
+    "flashKB": 40,
+    "name": "M453VC3AE",
+    "ramKB": 16
+  },
+  "0x10005100": {
+    "flashKB": 4,
+    "name": "M051LBN",
+    "ramKB": 4
+  },
+  "0x10005101": {
+    "flashKB": 4,
+    "name": "M051PBN",
+    "ramKB": 4
+  },
+  "0x10005102": {
+    "flashKB": 4,
+    "name": "M051YBN",
+    "ramKB": 4
+  },
+  "0x10005103": {
+    "flashKB": 4,
+    "name": "M051ZBN",
+    "ramKB": 4
+  },
+  "0x10005200": {
+    "flashKB": 8,
+    "name": "M052LBN",
+    "ramKB": 4
+  },
+  "0x10005201": {
+    "flashKB": 8,
+    "name": "M052PBN",
+    "ramKB": 4
+  },
+  "0x10005202": {
+    "flashKB": 8,
+    "name": "M052YBN",
+    "ramKB": 4
+  },
+  "0x10005203": {
+    "flashKB": 8,
+    "name": "M052ZBN",
+    "ramKB": 4
+  },
+  "0x10005400": {
+    "flashKB": 16,
+    "name": "M054LBN",
+    "ramKB": 4
+  },
+  "0x10005401": {
+    "flashKB": 16,
+    "name": "M054PBN",
+    "ramKB": 4
+  },
+  "0x10005402": {
+    "flashKB": 16,
+    "name": "M054YBN",
+    "ramKB": 4
+  },
+  "0x10005403": {
+    "flashKB": 16,
+    "name": "M054ZBN",
+    "ramKB": 4
+  },
+  "0x10005800": {
+    "flashKB": 32,
+    "name": "M058LBN",
+    "ramKB": 4
+  },
+  "0x10005801": {
+    "flashKB": 32,
+    "name": "M058PBN",
+    "ramKB": 4
+  },
+  "0x10005802": {
+    "flashKB": 32,
+    "name": "M058YBN",
+    "ramKB": 4
+  },
+  "0x10005803": {
+    "flashKB": 32,
+    "name": "M058ZBN",
+    "ramKB": 4
+  },
+  "0x10005a00": {
+    "flashKB": 64,
+    "name": "M0516LBN",
+    "ramKB": 4
+  },
+  "0x10005a01": {
+    "flashKB": 64,
+    "name": "M0516PBN",
+    "ramKB": 4
+  },
+  "0x10005a02": {
+    "flashKB": 64,
+    "name": "M0516YBN",
+    "ramKB": 4
+  },
+  "0x10005a03": {
+    "flashKB": 64,
+    "name": "M0516ZBN",
+    "ramKB": 4
+  },
+  "0x10010004": {
+    "flashKB": 64,
+    "name": "NUC100LD2BN",
+    "ramKB": 8
+  },
+  "0x10010005": {
+    "flashKB": 64,
+    "name": "NUC100LD1BN",
+    "ramKB": 4
+  },
+  "0x10010007": {
+    "flashKB": 32,
+    "name": "NUC100LC2BN",
+    "ramKB": 8
+  },
+  "0x10010008": {
+    "flashKB": 32,
+    "name": "NUC100LC1BN",
+    "ramKB": 4
+  },
+  "0x10010013": {
+    "flashKB": 64,
+    "name": "NUC100RD2BN",
+    "ramKB": 8
+  },
+  "0x10010014": {
+    "flashKB": 64,
+    "name": "NUC100RD1BN",
+    "ramKB": 4
+  },
+  "0x10010016": {
+    "flashKB": 32,
+    "name": "NUC100RC2BN",
+    "ramKB": 8
+  },
+  "0x10010017": {
+    "flashKB": 32,
+    "name": "NUC100RC1BN",
+    "ramKB": 4
+  },
+  "0x10010027": {
+    "flashKB": 64,
+    "name": "NUC100LD0BN",
+    "ramKB": 2
+  },
+  "0x10010028": {
+    "flashKB": 32,
+    "name": "NUC100LC0BN",
+    "ramKB": 2
+  },
+  "0x10010029": {
+    "flashKB": 16,
+    "name": "NUC100LB2BN",
+    "ramKB": 8
+  },
+  "0x10010030": {
+    "flashKB": 16,
+    "name": "NUC100LB1BN",
+    "ramKB": 4
+  },
+  "0x10010031": {
+    "flashKB": 16,
+    "name": "NUC100LB0BN",
+    "ramKB": 2
+  },
+  "0x10010032": {
+    "flashKB": 8,
+    "name": "NUC100LA2BN",
+    "ramKB": 8
+  },
+  "0x10010033": {
+    "flashKB": 8,
+    "name": "NUC100LA1BN",
+    "ramKB": 4
+  },
+  "0x10010034": {
+    "flashKB": 8,
+    "name": "NUC100LA0BN",
+    "ramKB": 2
+  },
+  "0x10010035": {
+    "flashKB": 64,
+    "name": "NUC100RD0BN",
+    "ramKB": 2
+  },
+  "0x10010036": {
+    "flashKB": 32,
+    "name": "NUC100RC0BN",
+    "ramKB": 2
+  },
+  "0x10010037": {
+    "flashKB": 16,
+    "name": "NUC100RB2BN",
+    "ramKB": 8
+  },
+  "0x10010038": {
+    "flashKB": 16,
+    "name": "NUC100RB1BN",
+    "ramKB": 4
+  },
+  "0x10010039": {
+    "flashKB": 16,
+    "name": "NUC100RB0BN",
+    "ramKB": 2
+  },
+  "0x10010040": {
+    "flashKB": 8,
+    "name": "NUC100RA2BN",
+    "ramKB": 8
+  },
+  "0x10010041": {
+    "flashKB": 8,
+    "name": "NUC100RA1BN",
+    "ramKB": 4
+  },
+  "0x10010042": {
+    "flashKB": 8,
+    "name": "NUC100RA0BN",
+    "ramKB": 2
+  },
+  "0x10010104": {
+    "flashKB": 64,
+    "name": "NUC101LD2BN",
+    "ramKB": 8
+  },
+  "0x10010105": {
+    "flashKB": 64,
+    "name": "NUC101LD1BN",
+    "ramKB": 4
+  },
+  "0x10010107": {
+    "flashKB": 32,
+    "name": "NUC101LC2BN",
+    "ramKB": 8
+  },
+  "0x10010108": {
+    "flashKB": 32,
+    "name": "NUC101LC1BN",
+    "ramKB": 4
+  },
+  "0x10010113": {
+    "flashKB": 64,
+    "name": "NUC101RD2BN",
+    "ramKB": 8
+  },
+  "0x10010114": {
+    "flashKB": 64,
+    "name": "NUC101RD1BN",
+    "ramKB": 4
+  },
+  "0x10010116": {
+    "flashKB": 32,
+    "name": "NUC101RC2BN",
+    "ramKB": 8
+  },
+  "0x10010117": {
+    "flashKB": 32,
+    "name": "NUC101RC1BN",
+    "ramKB": 4
+  },
+  "0x10010127": {
+    "flashKB": 64,
+    "name": "NUC101LD0BN",
+    "ramKB": 2
+  },
+  "0x10010128": {
+    "flashKB": 32,
+    "name": "NUC101LC0BN",
+    "ramKB": 2
+  },
+  "0x10010129": {
+    "flashKB": 16,
+    "name": "NUC101LB2BN",
+    "ramKB": 8
+  },
+  "0x10010130": {
+    "flashKB": 16,
+    "name": "NUC101LB1BN",
+    "ramKB": 4
+  },
+  "0x10010131": {
+    "flashKB": 16,
+    "name": "NUC101LB0BN",
+    "ramKB": 2
+  },
+  "0x10010132": {
+    "flashKB": 8,
+    "name": "NUC101LA2BN",
+    "ramKB": 8
+  },
+  "0x10010133": {
+    "flashKB": 8,
+    "name": "NUC101LA1BN",
+    "ramKB": 4
+  },
+  "0x10010134": {
+    "flashKB": 8,
+    "name": "NUC101LA0BN",
+    "ramKB": 2
+  },
+  "0x10010135": {
+    "flashKB": 64,
+    "name": "NUC101RD0BN",
+    "ramKB": 2
+  },
+  "0x10010136": {
+    "flashKB": 32,
+    "name": "NUC101RC0BN",
+    "ramKB": 2
+  },
+  "0x10010137": {
+    "flashKB": 16,
+    "name": "NUC101RB2BN",
+    "ramKB": 8
+  },
+  "0x10010138": {
+    "flashKB": 16,
+    "name": "NUC101RB1BN",
+    "ramKB": 4
+  },
+  "0x10010139": {
+    "flashKB": 16,
+    "name": "NUC101RB0BN",
+    "ramKB": 2
+  },
+  "0x10010140": {
+    "flashKB": 8,
+    "name": "NUC101RA2BN",
+    "ramKB": 8
+  },
+  "0x10010141": {
+    "flashKB": 8,
+    "name": "NUC101RA1BN",
+    "ramKB": 4
+  },
+  "0x10010142": {
+    "flashKB": 8,
+    "name": "NUC101RA0BN",
+    "ramKB": 2
+  },
+  "0x10010143": {
+    "flashKB": 64,
+    "name": "NUC101YD2BN",
+    "ramKB": 8
+  },
+  "0x10010144": {
+    "flashKB": 64,
+    "name": "NUC101YD1BN",
+    "ramKB": 4
+  },
+  "0x10010145": {
+    "flashKB": 64,
+    "name": "NUC101YD0BN",
+    "ramKB": 2
+  },
+  "0x10010146": {
+    "flashKB": 32,
+    "name": "NUC101YC2BN",
+    "ramKB": 8
+  },
+  "0x10010147": {
+    "flashKB": 32,
+    "name": "NUC101YC1BN",
+    "ramKB": 4
+  },
+  "0x10010148": {
+    "flashKB": 32,
+    "name": "NUC101YC0BN",
+    "ramKB": 2
+  },
+  "0x10010149": {
+    "flashKB": 16,
+    "name": "NUC101YB2BN",
+    "ramKB": 8
+  },
+  "0x10010150": {
+    "flashKB": 16,
+    "name": "NUC101YB1BN",
+    "ramKB": 4
+  },
+  "0x10010151": {
+    "flashKB": 16,
+    "name": "NUC101YB0BN",
+    "ramKB": 2
+  },
+  "0x10010152": {
+    "flashKB": 8,
+    "name": "NUC101YA2BN",
+    "ramKB": 8
+  },
+  "0x10010153": {
+    "flashKB": 8,
+    "name": "NUC101YA1BN",
+    "ramKB": 4
+  },
+  "0x10010154": {
+    "flashKB": 8,
+    "name": "NUC101YA0BN",
+    "ramKB": 2
+  },
+  "0x10012004": {
+    "flashKB": 64,
+    "name": "NUC120LD2BN",
+    "ramKB": 8
+  },
+  "0x10012005": {
+    "flashKB": 64,
+    "name": "NUC120LD1BN",
+    "ramKB": 4
+  },
+  "0x10012007": {
+    "flashKB": 32,
+    "name": "NUC120LC2BN",
+    "ramKB": 8
+  },
+  "0x10012008": {
+    "flashKB": 32,
+    "name": "NUC120LC1BN",
+    "ramKB": 4
+  },
+  "0x10012013": {
+    "flashKB": 64,
+    "name": "NUC120RD2BN",
+    "ramKB": 8
+  },
+  "0x10012014": {
+    "flashKB": 64,
+    "name": "NUC120RD1BN",
+    "ramKB": 4
+  },
+  "0x10012016": {
+    "flashKB": 32,
+    "name": "NUC120RC2BN",
+    "ramKB": 8
+  },
+  "0x10012017": {
+    "flashKB": 32,
+    "name": "NUC120RC1BN",
+    "ramKB": 4
+  },
+  "0x10012027": {
+    "flashKB": 64,
+    "name": "NUC120LD0BN",
+    "ramKB": 2
+  },
+  "0x10012028": {
+    "flashKB": 32,
+    "name": "NUC120LC0BN",
+    "ramKB": 2
+  },
+  "0x10012029": {
+    "flashKB": 16,
+    "name": "NUC120LB2BN",
+    "ramKB": 8
+  },
+  "0x10012030": {
+    "flashKB": 16,
+    "name": "NUC120LB1BN",
+    "ramKB": 4
+  },
+  "0x10012031": {
+    "flashKB": 16,
+    "name": "NUC120LB0BN",
+    "ramKB": 2
+  },
+  "0x10012032": {
+    "flashKB": 8,
+    "name": "NUC120LA2BN",
+    "ramKB": 8
+  },
+  "0x10012033": {
+    "flashKB": 8,
+    "name": "NUC120LA1BN",
+    "ramKB": 4
+  },
+  "0x10012034": {
+    "flashKB": 8,
+    "name": "NUC120LA0BN",
+    "ramKB": 2
+  },
+  "0x10012035": {
+    "flashKB": 64,
+    "name": "NUC120RD0BN",
+    "ramKB": 2
+  },
+  "0x10012036": {
+    "flashKB": 32,
+    "name": "NUC120RC0BN",
+    "ramKB": 2
+  },
+  "0x10012037": {
+    "flashKB": 16,
+    "name": "NUC120RB2BN",
+    "ramKB": 8
+  },
+  "0x10012038": {
+    "flashKB": 16,
+    "name": "NUC120RB1BN",
+    "ramKB": 4
+  },
+  "0x10012039": {
+    "flashKB": 16,
+    "name": "NUC120RB0BN",
+    "ramKB": 2
+  },
+  "0x10012040": {
+    "flashKB": 8,
+    "name": "NUC120RA2BN",
+    "ramKB": 8
+  },
+  "0x10012041": {
+    "flashKB": 8,
+    "name": "NUC120RA1BN",
+    "ramKB": 4
+  },
+  "0x10012042": {
+    "flashKB": 8,
+    "name": "NUC120RA0BN",
+    "ramKB": 2
+  },
+  "0x10013004": {
+    "flashKB": 64,
+    "name": "NUC130LD2BN",
+    "ramKB": 8
+  },
+  "0x10013005": {
+    "flashKB": 64,
+    "name": "NUC130LD1BN",
+    "ramKB": 4
+  },
+  "0x10013007": {
+    "flashKB": 32,
+    "name": "NUC130LC2BN",
+    "ramKB": 8
+  },
+  "0x10013008": {
+    "flashKB": 32,
+    "name": "NUC130LC1BN",
+    "ramKB": 4
+  },
+  "0x10013013": {
+    "flashKB": 64,
+    "name": "NUC130RD2BN",
+    "ramKB": 8
+  },
+  "0x10013014": {
+    "flashKB": 64,
+    "name": "NUC130RD1BN",
+    "ramKB": 4
+  },
+  "0x10013016": {
+    "flashKB": 32,
+    "name": "NUC130RC2BN",
+    "ramKB": 8
+  },
+  "0x10013017": {
+    "flashKB": 32,
+    "name": "NUC130RC1BN",
+    "ramKB": 4
+  },
+  "0x10013027": {
+    "flashKB": 64,
+    "name": "NUC130LD0BN",
+    "ramKB": 2
+  },
+  "0x10013028": {
+    "flashKB": 32,
+    "name": "NUC130LC0BN",
+    "ramKB": 2
+  },
+  "0x10013029": {
+    "flashKB": 16,
+    "name": "NUC130LB2BN",
+    "ramKB": 8
+  },
+  "0x10013030": {
+    "flashKB": 16,
+    "name": "NUC130LB1BN",
+    "ramKB": 4
+  },
+  "0x10013031": {
+    "flashKB": 16,
+    "name": "NUC130LB0BN",
+    "ramKB": 2
+  },
+  "0x10013032": {
+    "flashKB": 8,
+    "name": "NUC130LA2BN",
+    "ramKB": 8
+  },
+  "0x10013033": {
+    "flashKB": 8,
+    "name": "NUC130LA1BN",
+    "ramKB": 4
+  },
+  "0x10013034": {
+    "flashKB": 8,
+    "name": "NUC130LA0BN",
+    "ramKB": 2
+  },
+  "0x10013035": {
+    "flashKB": 64,
+    "name": "NUC130RD0BN",
+    "ramKB": 2
+  },
+  "0x10013036": {
+    "flashKB": 32,
+    "name": "NUC130RC0BN",
+    "ramKB": 2
+  },
+  "0x10013037": {
+    "flashKB": 16,
+    "name": "NUC130RB2BN",
+    "ramKB": 8
+  },
+  "0x10013038": {
+    "flashKB": 16,
+    "name": "NUC130RB1BN",
+    "ramKB": 4
+  },
+  "0x10013039": {
+    "flashKB": 16,
+    "name": "NUC130RB0BN",
+    "ramKB": 2
+  },
+  "0x10013040": {
+    "flashKB": 8,
+    "name": "NUC130RA2BN",
+    "ramKB": 8
+  },
+  "0x10013041": {
+    "flashKB": 8,
+    "name": "NUC130RA1BN",
+    "ramKB": 4
+  },
+  "0x10013042": {
+    "flashKB": 8,
+    "name": "NUC130RA0BN",
+    "ramKB": 2
+  },
+  "0x10013100": {
+    "flashKB": 68,
+    "name": "NUC131LD2AE",
+    "ramKB": 8
+  },
+  "0x10013103": {
+    "flashKB": 36,
+    "name": "NUC131LC2AE",
+    "ramKB": 8
+  },
+  "0x10013110": {
+    "flashKB": 68,
+    "name": "NUC131SD2AE",
+    "ramKB": 8
+  },
+  "0x10013113": {
+    "flashKB": 36,
+    "name": "NUC131SC2AE",
+    "ramKB": 8
+  },
+  "0x10014004": {
+    "flashKB": 64,
+    "name": "NUC140LD2BN",
+    "ramKB": 8
+  },
+  "0x10014005": {
+    "flashKB": 64,
+    "name": "NUC140LD1BN",
+    "ramKB": 4
+  },
+  "0x10014007": {
+    "flashKB": 32,
+    "name": "NUC140LC2BN",
+    "ramKB": 8
+  },
+  "0x10014008": {
+    "flashKB": 32,
+    "name": "NUC140LC1BN",
+    "ramKB": 4
+  },
+  "0x10014013": {
+    "flashKB": 64,
+    "name": "NUC140RD2BN",
+    "ramKB": 8
+  },
+  "0x10014014": {
+    "flashKB": 64,
+    "name": "NUC140RD1BN",
+    "ramKB": 4
+  },
+  "0x10014016": {
+    "flashKB": 32,
+    "name": "NUC140RC2BN",
+    "ramKB": 8
+  },
+  "0x10014017": {
+    "flashKB": 32,
+    "name": "NUC140RC1BN",
+    "ramKB": 4
+  },
+  "0x10014027": {
+    "flashKB": 64,
+    "name": "NUC140LD0BN",
+    "ramKB": 2
+  },
+  "0x10014028": {
+    "flashKB": 32,
+    "name": "NUC140LC0BN",
+    "ramKB": 2
+  },
+  "0x10014029": {
+    "flashKB": 16,
+    "name": "NUC140LB2BN",
+    "ramKB": 8
+  },
+  "0x10014030": {
+    "flashKB": 16,
+    "name": "NUC140LB1BN",
+    "ramKB": 4
+  },
+  "0x10014031": {
+    "flashKB": 16,
+    "name": "NUC140LB0BN",
+    "ramKB": 2
+  },
+  "0x10014032": {
+    "flashKB": 8,
+    "name": "NUC140LA2BN",
+    "ramKB": 8
+  },
+  "0x10014033": {
+    "flashKB": 8,
+    "name": "NUC140LA1BN",
+    "ramKB": 4
+  },
+  "0x10014034": {
+    "flashKB": 8,
+    "name": "NUC140LA0BN",
+    "ramKB": 2
+  },
+  "0x10014035": {
+    "flashKB": 64,
+    "name": "NUC140RD0BN",
+    "ramKB": 2
+  },
+  "0x10014036": {
+    "flashKB": 32,
+    "name": "NUC140RC0BN",
+    "ramKB": 2
+  },
+  "0x10014037": {
+    "flashKB": 16,
+    "name": "NUC140RB2BN",
+    "ramKB": 8
+  },
+  "0x10014038": {
+    "flashKB": 16,
+    "name": "NUC140RB1BN",
+    "ramKB": 4
+  },
+  "0x10014039": {
+    "flashKB": 16,
+    "name": "NUC140RB0BN",
+    "ramKB": 2
+  },
+  "0x10014040": {
+    "flashKB": 8,
+    "name": "NUC140RA2BN",
+    "ramKB": 8
+  },
+  "0x10014041": {
+    "flashKB": 8,
+    "name": "NUC140RA1BN",
+    "ramKB": 4
+  },
+  "0x10014042": {
+    "flashKB": 8,
+    "name": "NUC140RA0BN",
+    "ramKB": 2
+  },
+  "0x10020000": {
+    "flashKB": 128,
+    "name": "NUC200LE3AE",
+    "ramKB": 16
+  },
+  "0x10020004": {
+    "flashKB": 64,
+    "name": "NUC200LD2AE",
+    "ramKB": 8
+  },
+  "0x10020007": {
+    "flashKB": 32,
+    "name": "NUC200LC2AE",
+    "ramKB": 8
+  },
+  "0x10020018": {
+    "flashKB": 128,
+    "name": "NUC200VE3AE",
+    "ramKB": 16
+  },
+  "0x10020027": {
+    "flashKB": 128,
+    "name": "NUC200SE3AE",
+    "ramKB": 16
+  },
+  "0x10020031": {
+    "flashKB": 64,
+    "name": "NUC200SD2AE",
+    "ramKB": 8
+  },
+  "0x10020034": {
+    "flashKB": 32,
+    "name": "NUC200SC2AE",
+    "ramKB": 8
+  },
+  "0x10022000": {
+    "flashKB": 128,
+    "name": "NUC220LE3AE",
+    "ramKB": 16
+  },
+  "0x10022004": {
+    "flashKB": 64,
+    "name": "NUC220LD2AE",
+    "ramKB": 8
+  },
+  "0x10022007": {
+    "flashKB": 32,
+    "name": "NUC220LC2AE",
+    "ramKB": 8
+  },
+  "0x10022018": {
+    "flashKB": 128,
+    "name": "NUC220VE3AE",
+    "ramKB": 16
+  },
+  "0x10022027": {
+    "flashKB": 128,
+    "name": "NUC220SE3AE",
+    "ramKB": 16
+  },
+  "0x10022031": {
+    "flashKB": 64,
+    "name": "NUC220SD2AE",
+    "ramKB": 8
+  },
+  "0x10022034": {
+    "flashKB": 32,
+    "name": "NUC220SC2AE",
+    "ramKB": 4
+  },
+  "0x10023000": {
+    "flashKB": 128,
+    "name": "NUC230LE3AE",
+    "ramKB": 16
+  },
+  "0x10023004": {
+    "flashKB": 64,
+    "name": "NUC230LD2AE",
+    "ramKB": 8
+  },
+  "0x10023007": {
+    "flashKB": 32,
+    "name": "NUC230LC2AE",
+    "ramKB": 8
+  },
+  "0x10023018": {
+    "flashKB": 128,
+    "name": "NUC230VE3AE",
+    "ramKB": 16
+  },
+  "0x10023027": {
+    "flashKB": 128,
+    "name": "NUC230SE3AE",
+    "ramKB": 16
+  },
+  "0x10023031": {
+    "flashKB": 64,
+    "name": "NUC230SD2AE",
+    "ramKB": 8
+  },
+  "0x10023034": {
+    "flashKB": 32,
+    "name": "NUC230SC2AE",
+    "ramKB": 8
+  },
+  "0x10024000": {
+    "flashKB": 128,
+    "name": "NUC240LE3AE",
+    "ramKB": 16
+  },
+  "0x10024004": {
+    "flashKB": 64,
+    "name": "NUC240LD2AE",
+    "ramKB": 8
+  },
+  "0x10024007": {
+    "flashKB": 32,
+    "name": "NUC240LC2AE",
+    "ramKB": 8
+  },
+  "0x10024018": {
+    "flashKB": 128,
+    "name": "NUC240VE3AE",
+    "ramKB": 16
+  },
+  "0x10024027": {
+    "flashKB": 128,
+    "name": "NUC240SE3AE",
+    "ramKB": 16
+  },
+  "0x10024031": {
+    "flashKB": 64,
+    "name": "NUC240SD2AE",
+    "ramKB": 8
+  },
+  "0x10024034": {
+    "flashKB": 32,
+    "name": "NUC240SC2AE",
+    "ramKB": 8
+  },
+  "0x10051800": {
+    "flashKB": 68,
+    "name": "M0518LD2AE",
+    "ramKB": 8
+  },
+  "0x10051803": {
+    "flashKB": 36,
+    "name": "M0518LC2AE",
+    "ramKB": 8
+  },
+  "0x10051810": {
+    "flashKB": 68,
+    "name": "M0518SD2AE",
+    "ramKB": 8
+  },
+  "0x10051813": {
+    "flashKB": 36,
+    "name": "M0518SC2AE",
+    "ramKB": 8
+  },
+  "0x10205100": {
+    "flashKB": 4,
+    "name": "MINI51LBN",
+    "ramKB": 2
+  },
+  "0x10205101": {
+    "flashKB": 4,
+    "name": "MINI51QBN",
+    "ramKB": 2
+  },
+  "0x10205102": {
+    "flashKB": 4,
+    "name": "MINI51",
+    "ramKB": 2
+  },
+  "0x10205103": {
+    "flashKB": 4,
+    "name": "MINI51ZBN",
+    "ramKB": 2
+  },
+  "0x10205104": {
+    "flashKB": 4,
+    "name": "MINI51TBN",
+    "ramKB": 2
+  },
+  "0x10205200": {
+    "flashKB": 8,
+    "name": "MINI52LBN",
+    "ramKB": 2
+  },
+  "0x10205201": {
+    "flashKB": 8,
+    "name": "MINI52QBN",
+    "ramKB": 2
+  },
+  "0x10205202": {
+    "flashKB": 8,
+    "name": "MINI52",
+    "ramKB": 2
+  },
+  "0x10205203": {
+    "flashKB": 8,
+    "name": "MINI52ZBN",
+    "ramKB": 2
+  },
+  "0x10205204": {
+    "flashKB": 8,
+    "name": "MINI52TBN",
+    "ramKB": 2
+  },
+  "0x10205400": {
+    "flashKB": 16,
+    "name": "MINI54LBN",
+    "ramKB": 2
+  },
+  "0x10205401": {
+    "flashKB": 16,
+    "name": "MINI54QBN",
+    "ramKB": 2
+  },
+  "0x10205402": {
+    "flashKB": 16,
+    "name": "MINI54",
+    "ramKB": 2
+  },
+  "0x10205403": {
+    "flashKB": 16,
+    "name": "MINI54ZBN",
+    "ramKB": 2
+  },
+  "0x10205404": {
+    "flashKB": 16,
+    "name": "MINI54TBN",
+    "ramKB": 2
+  },
+  "0x10351000": {
+    "flashKB": 128,
+    "name": "MT510LE3BE",
+    "ramKB": 16
+  },
+  "0x10351001": {
+    "flashKB": 128,
+    "name": "MT510LE2BE",
+    "ramKB": 8
+  },
+  "0x10351002": {
+    "flashKB": 64,
+    "name": "MT510LD3BE",
+    "ramKB": 16
+  },
+  "0x10351003": {
+    "flashKB": 64,
+    "name": "MT510LD2BE",
+    "ramKB": 8
+  },
+  "0x10351004": {
+    "flashKB": 64,
+    "name": "MT510LD1BE",
+    "ramKB": 4
+  },
+  "0x10351005": {
+    "flashKB": 32,
+    "name": "MT510LC2BE",
+    "ramKB": 8
+  },
+  "0x10351006": {
+    "flashKB": 32,
+    "name": "MT510LC1BE",
+    "ramKB": 4
+  },
+  "0x10351007": {
+    "flashKB": 16,
+    "name": "MT510LB2BE",
+    "ramKB": 8
+  },
+  "0x10351008": {
+    "flashKB": 16,
+    "name": "MT510LB1BE",
+    "ramKB": 4
+  },
+  "0x10352000": {
+    "flashKB": 128,
+    "name": "MT520LE3BE",
+    "ramKB": 16
+  },
+  "0x10352001": {
+    "flashKB": 128,
+    "name": "MT520LE2BE",
+    "ramKB": 8
+  },
+  "0x10352002": {
+    "flashKB": 64,
+    "name": "MT520LD3BE",
+    "ramKB": 16
+  },
+  "0x10352003": {
+    "flashKB": 64,
+    "name": "MT520LD2BE",
+    "ramKB": 8
+  },
+  "0x10352004": {
+    "flashKB": 64,
+    "name": "MT520LD1BE",
+    "ramKB": 4
+  },
+  "0x10352005": {
+    "flashKB": 32,
+    "name": "MT520LC2BE",
+    "ramKB": 8
+  },
+  "0x10352006": {
+    "flashKB": 32,
+    "name": "MT520LC1BE",
+    "ramKB": 4
+  },
+  "0x10352007": {
+    "flashKB": 16,
+    "name": "MT520LB2BE",
+    "ramKB": 8
+  },
+  "0x10352008": {
+    "flashKB": 16,
+    "name": "MT520LB1BE",
+    "ramKB": 4
+  },
+  "0x10352020": {
+    "flashKB": 128,
+    "name": "MT520RE3BE",
+    "ramKB": 16
+  },
+  "0x10352021": {
+    "flashKB": 128,
+    "name": "MT520RE2BE",
+    "ramKB": 8
+  },
+  "0x10352022": {
+    "flashKB": 64,
+    "name": "MT520RD3BE",
+    "ramKB": 16
+  },
+  "0x10352023": {
+    "flashKB": 64,
+    "name": "MT520RD2BE",
+    "ramKB": 8
+  },
+  "0x10352024": {
+    "flashKB": 64,
+    "name": "MT520RD1BE",
+    "ramKB": 4
+  },
+  "0x10352025": {
+    "flashKB": 32,
+    "name": "MT520RC2BE",
+    "ramKB": 8
+  },
+  "0x10352026": {
+    "flashKB": 32,
+    "name": "MT520RC1BE",
+    "ramKB": 4
+  },
+  "0x10352027": {
+    "flashKB": 16,
+    "name": "MT520RB2BE",
+    "ramKB": 8
+  },
+  "0x10352028": {
+    "flashKB": 16,
+    "name": "MT520RB1BE",
+    "ramKB": 4
+  },
+  "0x10353030": {
+    "flashKB": 128,
+    "name": "MT530VE3BE",
+    "ramKB": 16
+  },
+  "0x10353031": {
+    "flashKB": 128,
+    "name": "MT530VE2BE",
+    "ramKB": 8
+  },
+  "0x10353032": {
+    "flashKB": 64,
+    "name": "MT530VD3BE",
+    "ramKB": 16
+  },
+  "0x10353033": {
+    "flashKB": 64,
+    "name": "MT530VD2BE",
+    "ramKB": 8
+  },
+  "0x10353034": {
+    "flashKB": 64,
+    "name": "MT530VD1BE",
+    "ramKB": 4
+  },
+  "0x10353035": {
+    "flashKB": 32,
+    "name": "MT530VC2BE",
+    "ramKB": 8
+  },
+  "0x10353036": {
+    "flashKB": 32,
+    "name": "MT530VC1BE",
+    "ramKB": 4
+  },
+  "0x10353037": {
+    "flashKB": 16,
+    "name": "MT530VB2BE",
+    "ramKB": 8
+  },
+  "0x10353038": {
+    "flashKB": 16,
+    "name": "MT530VB1BE",
+    "ramKB": 4
+  },
+  "0x1d000183": {
+    "flashKB": 141,
+    "name": "XXX916000",
+    "ramKB": 12
+  },
+  "0x1d010183": {
+    "flashKB": 141,
+    "name": "XXX916001",
+    "ramKB": 12
+  },
+  "0x1d020183": {
+    "flashKB": 141,
+    "name": "XXX916002",
+    "ramKB": 12
+  },
+  "0x1d020264": {
+    "flashKB": 64,
+    "name": "XXX9331",
+    "ramKB": 16
+  },
+  "0x1d020273": {
+    "flashKB": 96,
+    "name": "XXX9340",
+    "ramKB": 12
+  },
+  "0x1d020274": {
+    "flashKB": 96,
+    "name": "XXX9341",
+    "ramKB": 16
+  },
+  "0x1d020283": {
+    "flashKB": 145,
+    "name": "XXX9360",
+    "ramKB": 12
+  },
+  "0x1d020284": {
+    "flashKB": 145,
+    "name": "XXX9361",
+    "ramKB": 16
+  },
+  "0x1d030183": {
+    "flashKB": 141,
+    "name": "XXX916003",
+    "ramKB": 12
+  },
+  "0x1d040183": {
+    "flashKB": 141,
+    "name": "XXX916004",
+    "ramKB": 12
+  },
+  "0x1d0f0183": {
+    "flashKB": 141,
+    "name": "XXX91600f",
+    "ramKB": 12
+  },
+  "0x20005200": {
+    "flashKB": 8,
+    "name": "M052LDN",
+    "ramKB": 4
+  },
+  "0x20005203": {
+    "flashKB": 8,
+    "name": "M052ZDN",
+    "ramKB": 4
+  },
+  "0x20005204": {
+    "flashKB": 8,
+    "name": "M052TDN",
+    "ramKB": 4
+  },
+  "0x20005205": {
+    "flashKB": 8,
+    "name": "M052XDN",
+    "ramKB": 4
+  },
+  "0x20005400": {
+    "flashKB": 16,
+    "name": "M054LDN",
+    "ramKB": 4
+  },
+  "0x20005403": {
+    "flashKB": 16,
+    "name": "M054ZDN",
+    "ramKB": 4
+  },
+  "0x20005404": {
+    "flashKB": 16,
+    "name": "M054TDN",
+    "ramKB": 4
+  },
+  "0x20005405": {
+    "flashKB": 16,
+    "name": "M054XDN",
+    "ramKB": 4
+  },
+  "0x20005800": {
+    "flashKB": 32,
+    "name": "M058LDN",
+    "ramKB": 4
+  },
+  "0x20005803": {
+    "flashKB": 32,
+    "name": "M058ZDN",
+    "ramKB": 4
+  },
+  "0x20005804": {
+    "flashKB": 32,
+    "name": "M058TDN",
+    "ramKB": 4
+  },
+  "0x20005805": {
+    "flashKB": 32,
+    "name": "M058XDN",
+    "ramKB": 4
+  },
+  "0x20005a00": {
+    "flashKB": 64,
+    "name": "M0516LDN",
+    "ramKB": 4
+  },
+  "0x20005a03": {
+    "flashKB": 64,
+    "name": "M0516ZDN",
+    "ramKB": 4
+  },
+  "0x20005a04": {
+    "flashKB": 64,
+    "name": "M0516TDN",
+    "ramKB": 4
+  },
+  "0x20005a05": {
+    "flashKB": 64,
+    "name": "M0516XDN",
+    "ramKB": 4
+  },
+  "0x20010000": {
+    "flashKB": 128,
+    "name": "NUC100LE3CN",
+    "ramKB": 16
+  },
+  "0x20010001": {
+    "flashKB": 128,
+    "name": "NUC100LE2CN",
+    "ramKB": 8
+  },
+  "0x20010002": {
+    "flashKB": 128,
+    "name": "NUC100LE1CN",
+    "ramKB": 4
+  },
+  "0x20010003": {
+    "flashKB": 64,
+    "name": "NUC100LD3CN",
+    "ramKB": 16
+  },
+  "0x20010004": {
+    "flashKB": 64,
+    "name": "NUC100LD2CN",
+    "ramKB": 8
+  },
+  "0x20010005": {
+    "flashKB": 64,
+    "name": "NUC100LD1CN",
+    "ramKB": 4
+  },
+  "0x20010006": {
+    "flashKB": 32,
+    "name": "NUC100LC3CN",
+    "ramKB": 16
+  },
+  "0x20010007": {
+    "flashKB": 32,
+    "name": "NUC100LC2CN",
+    "ramKB": 8
+  },
+  "0x20010008": {
+    "flashKB": 32,
+    "name": "NUC100LC1CN",
+    "ramKB": 4
+  },
+  "0x20010009": {
+    "flashKB": 128,
+    "name": "NUC100RE3CN",
+    "ramKB": 16
+  },
+  "0x20010010": {
+    "flashKB": 128,
+    "name": "NUC100RE2CN",
+    "ramKB": 8
+  },
+  "0x20010011": {
+    "flashKB": 128,
+    "name": "NUC100RE1CN",
+    "ramKB": 4
+  },
+  "0x20010012": {
+    "flashKB": 64,
+    "name": "NUC100RD3CN",
+    "ramKB": 16
+  },
+  "0x20010013": {
+    "flashKB": 64,
+    "name": "NUC100RD2CN",
+    "ramKB": 8
+  },
+  "0x20010014": {
+    "flashKB": 64,
+    "name": "NUC100RD1CN",
+    "ramKB": 4
+  },
+  "0x20010015": {
+    "flashKB": 32,
+    "name": "NUC100RC3CN",
+    "ramKB": 16
+  },
+  "0x20010016": {
+    "flashKB": 32,
+    "name": "NUC100RC2CN",
+    "ramKB": 8
+  },
+  "0x20010017": {
+    "flashKB": 32,
+    "name": "NUC100RC1CN",
+    "ramKB": 4
+  },
+  "0x20010018": {
+    "flashKB": 128,
+    "name": "NUC100VE3CN",
+    "ramKB": 16
+  },
+  "0x20010019": {
+    "flashKB": 128,
+    "name": "NUC100VE2CN",
+    "ramKB": 8
+  },
+  "0x20010020": {
+    "flashKB": 128,
+    "name": "NUC100VE1CN",
+    "ramKB": 4
+  },
+  "0x20010021": {
+    "flashKB": 64,
+    "name": "NUC100VD3CN",
+    "ramKB": 16
+  },
+  "0x20010022": {
+    "flashKB": 64,
+    "name": "NUC100VD2CN",
+    "ramKB": 8
+  },
+  "0x20010023": {
+    "flashKB": 64,
+    "name": "NUC100VD1CN",
+    "ramKB": 4
+  },
+  "0x20010024": {
+    "flashKB": 32,
+    "name": "NUC100VC3CN",
+    "ramKB": 16
+  },
+  "0x20010025": {
+    "flashKB": 32,
+    "name": "NUC100VC2CN",
+    "ramKB": 8
+  },
+  "0x20010026": {
+    "flashKB": 32,
+    "name": "NUC100VC1CN",
+    "ramKB": 4
+  },
+  "0x20010100": {
+    "flashKB": 128,
+    "name": "NUC101LE3CN",
+    "ramKB": 16
+  },
+  "0x20010101": {
+    "flashKB": 128,
+    "name": "NUC101LE2CN",
+    "ramKB": 8
+  },
+  "0x20010102": {
+    "flashKB": 128,
+    "name": "NUC101LE1CN",
+    "ramKB": 4
+  },
+  "0x20010103": {
+    "flashKB": 64,
+    "name": "NUC101LD3CN",
+    "ramKB": 16
+  },
+  "0x20010104": {
+    "flashKB": 64,
+    "name": "NUC101LD2CN",
+    "ramKB": 8
+  },
+  "0x20010105": {
+    "flashKB": 64,
+    "name": "NUC101LD1CN",
+    "ramKB": 4
+  },
+  "0x20010106": {
+    "flashKB": 32,
+    "name": "NUC101LC3CN",
+    "ramKB": 16
+  },
+  "0x20010107": {
+    "flashKB": 32,
+    "name": "NUC101LC2CN",
+    "ramKB": 8
+  },
+  "0x20010108": {
+    "flashKB": 32,
+    "name": "NUC101LC1CN",
+    "ramKB": 4
+  },
+  "0x20010109": {
+    "flashKB": 128,
+    "name": "NUC101RE3CN",
+    "ramKB": 16
+  },
+  "0x20010110": {
+    "flashKB": 128,
+    "name": "NUC101RE2CN",
+    "ramKB": 8
+  },
+  "0x20010111": {
+    "flashKB": 128,
+    "name": "NUC101RE1CN",
+    "ramKB": 4
+  },
+  "0x20010112": {
+    "flashKB": 64,
+    "name": "NUC101RD3CN",
+    "ramKB": 16
+  },
+  "0x20010113": {
+    "flashKB": 64,
+    "name": "NUC101RD2CN",
+    "ramKB": 8
+  },
+  "0x20010114": {
+    "flashKB": 64,
+    "name": "NUC101RD1CN",
+    "ramKB": 4
+  },
+  "0x20010115": {
+    "flashKB": 32,
+    "name": "NUC101RC3CN",
+    "ramKB": 16
+  },
+  "0x20010116": {
+    "flashKB": 32,
+    "name": "NUC101RC2CN",
+    "ramKB": 8
+  },
+  "0x20010117": {
+    "flashKB": 32,
+    "name": "NUC101RC1CN",
+    "ramKB": 4
+  },
+  "0x20010118": {
+    "flashKB": 128,
+    "name": "NUC101VE3CN",
+    "ramKB": 16
+  },
+  "0x20010119": {
+    "flashKB": 128,
+    "name": "NUC101VE2CN",
+    "ramKB": 8
+  },
+  "0x20010120": {
+    "flashKB": 128,
+    "name": "NUC101VE1CN",
+    "ramKB": 4
+  },
+  "0x20010121": {
+    "flashKB": 64,
+    "name": "NUC101VD3CN",
+    "ramKB": 16
+  },
+  "0x20010122": {
+    "flashKB": 64,
+    "name": "NUC101VD2CN",
+    "ramKB": 8
+  },
+  "0x20010123": {
+    "flashKB": 64,
+    "name": "NUC101VD1CN",
+    "ramKB": 4
+  },
+  "0x20010124": {
+    "flashKB": 32,
+    "name": "NUC101VC3CN",
+    "ramKB": 16
+  },
+  "0x20010125": {
+    "flashKB": 32,
+    "name": "NUC101VC2CN",
+    "ramKB": 8
+  },
+  "0x20010126": {
+    "flashKB": 32,
+    "name": "NUC101VC1CN",
+    "ramKB": 4
+  },
+  "0x20012000": {
+    "flashKB": 128,
+    "name": "NUC120LE3CN",
+    "ramKB": 16
+  },
+  "0x20012001": {
+    "flashKB": 128,
+    "name": "NUC120LE2CN",
+    "ramKB": 8
+  },
+  "0x20012002": {
+    "flashKB": 128,
+    "name": "NUC120LE1CN",
+    "ramKB": 4
+  },
+  "0x20012003": {
+    "flashKB": 64,
+    "name": "NUC120LD3CN",
+    "ramKB": 16
+  },
+  "0x20012004": {
+    "flashKB": 64,
+    "name": "NUC120LD2CN",
+    "ramKB": 8
+  },
+  "0x20012005": {
+    "flashKB": 64,
+    "name": "NUC120LD1CN",
+    "ramKB": 4
+  },
+  "0x20012006": {
+    "flashKB": 32,
+    "name": "NUC120LC3CN",
+    "ramKB": 16
+  },
+  "0x20012007": {
+    "flashKB": 32,
+    "name": "NUC120LC2CN",
+    "ramKB": 8
+  },
+  "0x20012008": {
+    "flashKB": 32,
+    "name": "NUC120LC1CN",
+    "ramKB": 4
+  },
+  "0x20012009": {
+    "flashKB": 128,
+    "name": "NUC120RE3CN",
+    "ramKB": 16
+  },
+  "0x20012010": {
+    "flashKB": 128,
+    "name": "NUC120RE2CN",
+    "ramKB": 8
+  },
+  "0x20012011": {
+    "flashKB": 128,
+    "name": "NUC120RE1CN",
+    "ramKB": 4
+  },
+  "0x20012012": {
+    "flashKB": 64,
+    "name": "NUC120RD3CN",
+    "ramKB": 16
+  },
+  "0x20012013": {
+    "flashKB": 64,
+    "name": "NUC120RD2CN",
+    "ramKB": 8
+  },
+  "0x20012014": {
+    "flashKB": 64,
+    "name": "NUC120RD1CN",
+    "ramKB": 4
+  },
+  "0x20012015": {
+    "flashKB": 32,
+    "name": "NUC120RC3CN",
+    "ramKB": 16
+  },
+  "0x20012016": {
+    "flashKB": 32,
+    "name": "NUC120RC2CN",
+    "ramKB": 8
+  },
+  "0x20012017": {
+    "flashKB": 32,
+    "name": "NUC120RC1CN",
+    "ramKB": 4
+  },
+  "0x20012018": {
+    "flashKB": 128,
+    "name": "NUC120VE3CN",
+    "ramKB": 16
+  },
+  "0x20012019": {
+    "flashKB": 128,
+    "name": "NUC120VE2CN",
+    "ramKB": 8
+  },
+  "0x20012020": {
+    "flashKB": 128,
+    "name": "NUC120VE1CN",
+    "ramKB": 4
+  },
+  "0x20012021": {
+    "flashKB": 64,
+    "name": "NUC120VD3CN",
+    "ramKB": 16
+  },
+  "0x20012022": {
+    "flashKB": 64,
+    "name": "NUC120VD2CN",
+    "ramKB": 8
+  },
+  "0x20012023": {
+    "flashKB": 64,
+    "name": "NUC120VD1CN",
+    "ramKB": 4
+  },
+  "0x20012024": {
+    "flashKB": 32,
+    "name": "NUC120VC3CN",
+    "ramKB": 16
+  },
+  "0x20012025": {
+    "flashKB": 32,
+    "name": "NUC120VC2CN",
+    "ramKB": 8
+  },
+  "0x20012026": {
+    "flashKB": 32,
+    "name": "NUC120VC1CN",
+    "ramKB": 4
+  },
+  "0x20013000": {
+    "flashKB": 128,
+    "name": "NUC130LE3CN",
+    "ramKB": 16
+  },
+  "0x20013001": {
+    "flashKB": 128,
+    "name": "NUC130LE2CN",
+    "ramKB": 8
+  },
+  "0x20013002": {
+    "flashKB": 128,
+    "name": "NUC130LE1CN",
+    "ramKB": 4
+  },
+  "0x20013003": {
+    "flashKB": 64,
+    "name": "NUC130LD3CN",
+    "ramKB": 16
+  },
+  "0x20013004": {
+    "flashKB": 64,
+    "name": "NUC130LD2CN",
+    "ramKB": 8
+  },
+  "0x20013005": {
+    "flashKB": 64,
+    "name": "NUC130LD1CN",
+    "ramKB": 4
+  },
+  "0x20013006": {
+    "flashKB": 32,
+    "name": "NUC130LC3CN",
+    "ramKB": 16
+  },
+  "0x20013007": {
+    "flashKB": 32,
+    "name": "NUC130LC2CN",
+    "ramKB": 8
+  },
+  "0x20013008": {
+    "flashKB": 32,
+    "name": "NUC130LC1CN",
+    "ramKB": 4
+  },
+  "0x20013009": {
+    "flashKB": 128,
+    "name": "NUC130RE3CN",
+    "ramKB": 16
+  },
+  "0x20013010": {
+    "flashKB": 128,
+    "name": "NUC130RE2CN",
+    "ramKB": 8
+  },
+  "0x20013011": {
+    "flashKB": 128,
+    "name": "NUC130RE1CN",
+    "ramKB": 4
+  },
+  "0x20013012": {
+    "flashKB": 64,
+    "name": "NUC130RD3CN",
+    "ramKB": 16
+  },
+  "0x20013013": {
+    "flashKB": 64,
+    "name": "NUC130RD2CN",
+    "ramKB": 8
+  },
+  "0x20013014": {
+    "flashKB": 64,
+    "name": "NUC130RD1CN",
+    "ramKB": 4
+  },
+  "0x20013015": {
+    "flashKB": 32,
+    "name": "NUC130RC3CN",
+    "ramKB": 16
+  },
+  "0x20013016": {
+    "flashKB": 32,
+    "name": "NUC130RC2CN",
+    "ramKB": 8
+  },
+  "0x20013017": {
+    "flashKB": 32,
+    "name": "NUC130RC1CN",
+    "ramKB": 4
+  },
+  "0x20013018": {
+    "flashKB": 128,
+    "name": "NUC130VE3CN",
+    "ramKB": 16
+  },
+  "0x20013019": {
+    "flashKB": 128,
+    "name": "NUC130VE2CN",
+    "ramKB": 8
+  },
+  "0x20013020": {
+    "flashKB": 128,
+    "name": "NUC130VE1CN",
+    "ramKB": 4
+  },
+  "0x20013021": {
+    "flashKB": 64,
+    "name": "NUC130VD3CN",
+    "ramKB": 16
+  },
+  "0x20013022": {
+    "flashKB": 64,
+    "name": "NUC130VD2CN",
+    "ramKB": 8
+  },
+  "0x20013023": {
+    "flashKB": 64,
+    "name": "NUC130VD1CN",
+    "ramKB": 4
+  },
+  "0x20013024": {
+    "flashKB": 32,
+    "name": "NUC130VC3CN",
+    "ramKB": 16
+  },
+  "0x20013025": {
+    "flashKB": 32,
+    "name": "NUC130VC2CN",
+    "ramKB": 8
+  },
+  "0x20013026": {
+    "flashKB": 32,
+    "name": "NUC130VC1CN",
+    "ramKB": 4
+  },
+  "0x20014000": {
+    "flashKB": 128,
+    "name": "NUC140LE3CN",
+    "ramKB": 16
+  },
+  "0x20014001": {
+    "flashKB": 128,
+    "name": "NUC140LE2CN",
+    "ramKB": 8
+  },
+  "0x20014002": {
+    "flashKB": 128,
+    "name": "NUC140LE1CN",
+    "ramKB": 4
+  },
+  "0x20014003": {
+    "flashKB": 64,
+    "name": "NUC140LD3CN",
+    "ramKB": 16
+  },
+  "0x20014004": {
+    "flashKB": 64,
+    "name": "NUC140LD2CN",
+    "ramKB": 8
+  },
+  "0x20014005": {
+    "flashKB": 64,
+    "name": "NUC140LD1CN",
+    "ramKB": 4
+  },
+  "0x20014006": {
+    "flashKB": 32,
+    "name": "NUC140LC3CN",
+    "ramKB": 16
+  },
+  "0x20014007": {
+    "flashKB": 32,
+    "name": "NUC140LC2CN",
+    "ramKB": 8
+  },
+  "0x20014008": {
+    "flashKB": 32,
+    "name": "NUC140LC1CN",
+    "ramKB": 4
+  },
+  "0x20014009": {
+    "flashKB": 128,
+    "name": "NUC140RE3CN",
+    "ramKB": 16
+  },
+  "0x20014010": {
+    "flashKB": 128,
+    "name": "NUC140RE2CN",
+    "ramKB": 8
+  },
+  "0x20014011": {
+    "flashKB": 128,
+    "name": "NUC140RE1CN",
+    "ramKB": 4
+  },
+  "0x20014012": {
+    "flashKB": 64,
+    "name": "NUC140RD3CN",
+    "ramKB": 16
+  },
+  "0x20014013": {
+    "flashKB": 64,
+    "name": "NUC140RD2CN",
+    "ramKB": 8
+  },
+  "0x20014014": {
+    "flashKB": 64,
+    "name": "NUC140RD1CN",
+    "ramKB": 4
+  },
+  "0x20014015": {
+    "flashKB": 32,
+    "name": "NUC140RC3CN",
+    "ramKB": 16
+  },
+  "0x20014016": {
+    "flashKB": 32,
+    "name": "NUC140RC2CN",
+    "ramKB": 8
+  },
+  "0x20014017": {
+    "flashKB": 32,
+    "name": "NUC140RC1CN",
+    "ramKB": 4
+  },
+  "0x20014018": {
+    "flashKB": 128,
+    "name": "NUC140VE3CN",
+    "ramKB": 16
+  },
+  "0x20014019": {
+    "flashKB": 128,
+    "name": "NUC140VE2CN",
+    "ramKB": 8
+  },
+  "0x20014020": {
+    "flashKB": 128,
+    "name": "NUC140VE1CN",
+    "ramKB": 4
+  },
+  "0x20014021": {
+    "flashKB": 64,
+    "name": "NUC140VD3CN",
+    "ramKB": 16
+  },
+  "0x20014022": {
+    "flashKB": 64,
+    "name": "NUC140VD2CN",
+    "ramKB": 8
+  },
+  "0x20014023": {
+    "flashKB": 64,
+    "name": "NUC140VD1CN",
+    "ramKB": 4
+  },
+  "0x20014024": {
+    "flashKB": 32,
+    "name": "NUC140VC3CN",
+    "ramKB": 16
+  },
+  "0x20014025": {
+    "flashKB": 32,
+    "name": "NUC140VC2CN",
+    "ramKB": 8
+  },
+  "0x20014026": {
+    "flashKB": 32,
+    "name": "NUC140VC1CN",
+    "ramKB": 4
+  },
+  "0x20205100": {
+    "flashKB": 4,
+    "name": "MINI51LDE",
+    "ramKB": 2
+  },
+  "0x20205101": {
+    "flashKB": 4,
+    "name": "MINI51QDE",
+    "ramKB": 2
+  },
+  "0x20205102": {
+    "flashKB": 4,
+    "name": "MINI51",
+    "ramKB": 2
+  },
+  "0x20205103": {
+    "flashKB": 4,
+    "name": "MINI51ZDE",
+    "ramKB": 2
+  },
+  "0x20205104": {
+    "flashKB": 4,
+    "name": "MINI51TDE",
+    "ramKB": 2
+  },
+  "0x20205105": {
+    "flashKB": 4,
+    "name": "MINI51FDE",
+    "ramKB": 2
+  },
+  "0x20205200": {
+    "flashKB": 8,
+    "name": "MINI52LDE",
+    "ramKB": 2
+  },
+  "0x20205201": {
+    "flashKB": 8,
+    "name": "MINI52QDE",
+    "ramKB": 2
+  },
+  "0x20205202": {
+    "flashKB": 8,
+    "name": "MINI52",
+    "ramKB": 2
+  },
+  "0x20205203": {
+    "flashKB": 8,
+    "name": "MINI52ZDE",
+    "ramKB": 2
+  },
+  "0x20205204": {
+    "flashKB": 8,
+    "name": "MINI52TDE",
+    "ramKB": 2
+  },
+  "0x20205205": {
+    "flashKB": 8,
+    "name": "MINI52FDE",
+    "ramKB": 2
+  },
+  "0x20205400": {
+    "flashKB": 16,
+    "name": "MINI54LDE",
+    "ramKB": 2
+  },
+  "0x20205401": {
+    "flashKB": 16,
+    "name": "MINI54QDE",
+    "ramKB": 2
+  },
+  "0x20205402": {
+    "flashKB": 16,
+    "name": "MINI54",
+    "ramKB": 2
+  },
+  "0x20205403": {
+    "flashKB": 16,
+    "name": "MINI54ZDE",
+    "ramKB": 2
+  },
+  "0x20205404": {
+    "flashKB": 16,
+    "name": "MINI54TDE",
+    "ramKB": 2
+  },
+  "0x20205405": {
+    "flashKB": 16,
+    "name": "MINI54FDE",
+    "ramKB": 2
+  },
+  "0x20205500": {
+    "flashKB": 16,
+    "name": "MINI55LDE",
+    "ramKB": 2
+  },
+  "0x30005200": {
+    "flashKB": 8,
+    "name": "M052LDE",
+    "ramKB": 4
+  },
+  "0x30005203": {
+    "flashKB": 8,
+    "name": "M052ZDE",
+    "ramKB": 4
+  },
+  "0x30005204": {
+    "flashKB": 8,
+    "name": "M052TDE",
+    "ramKB": 4
+  },
+  "0x30005205": {
+    "flashKB": 8,
+    "name": "M052XDE",
+    "ramKB": 4
+  },
+  "0x30005400": {
+    "flashKB": 16,
+    "name": "M054LDE",
+    "ramKB": 4
+  },
+  "0x30005403": {
+    "flashKB": 16,
+    "name": "M054ZDE",
+    "ramKB": 4
+  },
+  "0x30005404": {
+    "flashKB": 16,
+    "name": "M054TDE",
+    "ramKB": 4
+  },
+  "0x30005405": {
+    "flashKB": 16,
+    "name": "M054XDE",
+    "ramKB": 4
+  },
+  "0x30005800": {
+    "flashKB": 32,
+    "name": "M058LDE",
+    "ramKB": 4
+  },
+  "0x30005803": {
+    "flashKB": 32,
+    "name": "M058ZDE",
+    "ramKB": 4
+  },
+  "0x30005804": {
+    "flashKB": 32,
+    "name": "M058TDE",
+    "ramKB": 4
+  },
+  "0x30005805": {
+    "flashKB": 32,
+    "name": "M058XDE",
+    "ramKB": 4
+  },
+  "0x30005a00": {
+    "flashKB": 64,
+    "name": "M0516LDE",
+    "ramKB": 4
+  },
+  "0x30005a03": {
+    "flashKB": 64,
+    "name": "M0516ZDE",
+    "ramKB": 4
+  },
+  "0x30005a04": {
+    "flashKB": 64,
+    "name": "M0516TDE",
+    "ramKB": 4
+  },
+  "0x30005a05": {
+    "flashKB": 64,
+    "name": "M0516XDE",
+    "ramKB": 4
+  },
+  "0x30010000": {
+    "flashKB": 128,
+    "name": "NUC100LE3DN",
+    "ramKB": 16
+  },
+  "0x30010003": {
+    "flashKB": 64,
+    "name": "NUC100LD3DN",
+    "ramKB": 16
+  },
+  "0x30010004": {
+    "flashKB": 64,
+    "name": "NUC100LD2DN",
+    "ramKB": 8
+  },
+  "0x30010005": {
+    "flashKB": 64,
+    "name": "NUC100LD1DN",
+    "ramKB": 4
+  },
+  "0x30010008": {
+    "flashKB": 32,
+    "name": "NUC100LC1DN",
+    "ramKB": 4
+  },
+  "0x30010009": {
+    "flashKB": 128,
+    "name": "NUC100RE3DN",
+    "ramKB": 16
+  },
+  "0x30010012": {
+    "flashKB": 64,
+    "name": "NUC100RD3DN",
+    "ramKB": 16
+  },
+  "0x30010013": {
+    "flashKB": 64,
+    "name": "NUC100RD2DN",
+    "ramKB": 8
+  },
+  "0x30010014": {
+    "flashKB": 64,
+    "name": "NUC100RD1DN",
+    "ramKB": 4
+  },
+  "0x30010017": {
+    "flashKB": 32,
+    "name": "NUC100RC1DN",
+    "ramKB": 4
+  },
+  "0x30010018": {
+    "flashKB": 128,
+    "name": "NUC100VE3DN",
+    "ramKB": 16
+  },
+  "0x30010021": {
+    "flashKB": 64,
+    "name": "NUC100VD3DN",
+    "ramKB": 16
+  },
+  "0x30010022": {
+    "flashKB": 64,
+    "name": "NUC100VD2DN",
+    "ramKB": 8
+  },
+  "0x30012000": {
+    "flashKB": 128,
+    "name": "NUC120LE3DN",
+    "ramKB": 16
+  },
+  "0x30012003": {
+    "flashKB": 64,
+    "name": "NUC120LD3DN",
+    "ramKB": 16
+  },
+  "0x30012004": {
+    "flashKB": 64,
+    "name": "NUC120LD2DN",
+    "ramKB": 8
+  },
+  "0x30012005": {
+    "flashKB": 64,
+    "name": "NUC120LD1DN",
+    "ramKB": 4
+  },
+  "0x30012008": {
+    "flashKB": 32,
+    "name": "NUC120LC1DN",
+    "ramKB": 4
+  },
+  "0x30012009": {
+    "flashKB": 128,
+    "name": "NUC120RE3DN",
+    "ramKB": 16
+  },
+  "0x30012012": {
+    "flashKB": 64,
+    "name": "NUC120RD3DN",
+    "ramKB": 16
+  },
+  "0x30012013": {
+    "flashKB": 64,
+    "name": "NUC120RD2DN",
+    "ramKB": 8
+  },
+  "0x30012014": {
+    "flashKB": 64,
+    "name": "NUC120RD1DN",
+    "ramKB": 4
+  },
+  "0x30012017": {
+    "flashKB": 32,
+    "name": "NUC120RC1DN",
+    "ramKB": 4
+  },
+  "0x30012018": {
+    "flashKB": 128,
+    "name": "NUC120VE3DN",
+    "ramKB": 16
+  },
+  "0x30012021": {
+    "flashKB": 64,
+    "name": "NUC120VD3DN",
+    "ramKB": 16
+  },
+  "0x30012022": {
+    "flashKB": 64,
+    "name": "NUC120VD2DN",
+    "ramKB": 8
+  },
+  "0x30013017": {
+    "flashKB": 32,
+    "name": "NUC130RC1DN",
+    "ramKB": 4
+  },
+  "0x40013017": {
+    "flashKB": 32,
+    "name": "NUC230RC1AE",
+    "ramKB": 4
+  },
+  "0xffffffff": {
+    "flashKB": 64,
+    "name": "M05X_TEST",
+    "ramKB": 4
+  }
+}

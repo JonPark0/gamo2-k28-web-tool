@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gamo2 K28 Web Tool — Firmware Updater &amp; Configurator</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">K28</div>
+        <div>
+          <h1>Gamo2 K28 Web Tool</h1>
+          <p class="subtitle">WebHID Nuvoton ISP 펌웨어 업데이터 &amp; 키맵/모드 설정기</p>
+        </div>
+      </div>
+
+      <div class="connection-controls">
+        <label class="checkbox-inline" title="기본 Nuvoton ISP 장치(0416:3F00)도 함께 검색">
+          <input type="checkbox" id="chk-default-vid" />
+          <span>기본 Nuvoton VID 포함</span>
+        </label>
+        <button id="btn-connect" class="btn btn-primary">ISP 장치 연결 (0x7545:0x1020)</button>
+        <button id="btn-reboot" class="btn btn-secondary" disabled>APROM 재부팅</button>
+        <button id="btn-disconnect" class="btn btn-ghost" disabled>연결 해제</button>
+      </div>
+    </header>
+
+    <section id="webhid-warning" class="banner banner-warning hidden">
+      이 브라우저는 <strong>WebHID API</strong>를 지원하지 않습니다. 기기 연결을 위해 Chrome, Edge, Opera 등 Chromium 기반 브라우저(HTTPS 또는 localhost)에서 열어 주세요.
+    </section>
+
+    <section class="device-strip" id="device-strip">
+      <div class="status-pill disconnected" id="status-pill">
+        <span class="dot"></span>
+        <span id="status-text">연결 안 됨 — K28을 ISP(부트로더) 모드로 연결하세요</span>
+      </div>
+      <div class="device-meta" id="device-meta">
+        <span><strong>MCU:</strong> <code id="meta-mcu">-</code></span>
+        <span><strong>Device ID:</strong> <code id="meta-id">-</code></span>
+        <span><strong>ISP Ver:</strong> <code id="meta-fw">-</code></span>
+        <span><strong>Flash / RAM:</strong> <code id="meta-mem">-</code></span>
+        <span><strong>Config Target:</strong> <code id="meta-target">-</code></span>
+      </div>
+    </section>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="firmware" role="tab" aria-selected="true">
+        1. 펌웨어 업그레이드 (APROM)
+      </button>
+      <button class="tab" data-tab="config" role="tab" aria-selected="false">
+        2. 키 할당 &amp; 모드 설정 (0x0001FE00)
+      </button>
+    </nav>
+
+    <main class="main-content">
+      <!-- TAB 1: FIRMWARE UPDATER -->
+      <section id="tab-firmware" class="panel active">
+        <div class="grid-two">
+          <div class="card">
+            <h2>펌웨어 바이너리 선택 (.bin)</h2>
+            <p class="muted">
+              <code>SS141_HOST_V40.bin</code> 또는 <code>SS141_LED_V19.bin</code> 등 ARM Cortex-M 바이너리를 선택하세요.
+              안전을 위해 칩 락/부트 설정(<code>CONFIG0/1</code>)은 절대 수정하지 않습니다.
+            </p>
+
+            <div id="dropzone" class="dropzone" tabindex="0">
+              <input type="file" id="fw-file-input" accept=".bin" hidden />
+              <div class="dropzone-icon">📦</div>
+              <div class="dropzone-title">클릭하거나 .bin 파일을 여기로 드래그하세요</div>
+              <div class="dropzone-sub" id="fw-file-summary">선택된 파일 없음</div>
+            </div>
+
+            <div id="fw-validation" class="validation-box hidden"></div>
+
+            <div class="form-row">
+              <label class="checkbox-inline">
+                <input type="checkbox" id="chk-auto-reboot" checked />
+                <span>플래싱 완료 후 자동으로 APROM 재부팅</span>
+              </label>
+            </div>
+
+            <div class="progress-wrap">
+              <div class="progress-bar">
+                <div class="progress-fill" id="fw-progress-fill" style="width: 0%"></div>
+              </div>
+              <div class="progress-label">
+                <span id="fw-progress-text">대기 중</span>
+                <span id="fw-progress-pct">0%</span>
+              </div>
+            </div>
+
+            <div class="actions-row">
+              <button id="btn-flash-fw" class="btn btn-primary btn-lg" disabled>
+                펌웨어 플래싱 시작 (CMD_UPDATE_APROM)
+              </button>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2>ISP 모드 진입 및 안전 가이드</h2>
+            <ul class="guide-list">
+              <li>
+                <strong>1단계 (ISP 진입):</strong> K28을 기존 공식 업데이터(<code>UpdateV1.1.exe</code>)와 동일한 물리 키 조합으로 부트로더 모드에 진입시킨 뒤 USB를 연결하세요.
+              </li>
+              <li>
+                <strong>2단계 (WebHID 연결):</strong> 상단 <em>ISP 장치 연결</em> 버튼을 눌러 <code>VID 0x7545 / PID 0x1020</code> 장치를 선택합니다.
+              </li>
+              <li>
+                <strong>3단계 (검증 및 쓰기):</strong> 펌웨어의 ARM Cortex-M 벡터 테이블(Initial SP / Reset Vector)과 용량을 자동 검증한 뒤 64바이트 패킷 단위 체크섬으로 안전하게 기록합니다.
+              </li>
+              <li>
+                <strong>복구 안전성:</strong> LDROM 부트로더 영역은 보호되어 있어 전송 중 연결이 끊기더라도 다시 ISP 모드로 진입해 복구할 수 있습니다.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: KEYMAP & MODE CONFIGURATOR -->
+      <section id="tab-config" class="panel">
+        <div class="banner banner-info">
+          <strong>ISP 설정 쓰기 안내 (방안 A):</strong> Nuvoton ISP 프로토콜 특성상 기기 Flash 읽기(Read)는 지원되지 않습니다.
+          웹에서 프리셋을 편집·로컬 저장(JSON / 브라우저 저장소)한 뒤, ISP 모드에서 <code>0x0001FE00</code>(512B) 설정 페이지에 덮어씁니다.
+        </div>
+
+        <div class="grid-config">
+          <!-- Global Settings Card -->
+          <div class="card">
+            <h2>전역 모드 &amp; LED 설정</h2>
+
+            <div class="field">
+              <label for="sel-usb-mode">USB 동작 모드 (0~23)</label>
+              <select id="sel-usb-mode"></select>
+              <small class="muted" id="usb-mode-vidpid"></small>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="sel-led-mode">LED 모드 ('1'~'7')</label>
+                <select id="sel-led-mode"></select>
+              </div>
+              <div class="field">
+                <label for="inp-led-param">LED 파라미터 (0~99)</label>
+                <input type="number" id="inp-led-param" min="0" max="99" value="1" />
+              </div>
+              <div class="field">
+                <label for="sel-profile-flag">프로필 플래그 (0~2)</label>
+                <select id="sel-profile-flag">
+                  <option value="0">0 (기본)</option>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                </select>
+              </div>
+            </div>
+
+            <hr class="divider" />
+
+            <h3>프리셋 관리 &amp; 내보내기</h3>
+            <div class="actions-wrap">
+              <button id="btn-save-local" class="btn btn-secondary">브라우저에 저장</button>
+              <button id="btn-load-local" class="btn btn-secondary">저장본 불러오기</button>
+              <button id="btn-export-json" class="btn btn-ghost">JSON 내보내기</button>
+              <button id="btn-import-json" class="btn btn-ghost">JSON 불러오기</button>
+              <input type="file" id="json-file-input" accept=".json" hidden />
+              <button id="btn-export-bin" class="btn btn-ghost">512B .bin 내보내기</button>
+              <button id="btn-reset-all" class="btn btn-danger-ghost">전체 초기화</button>
+            </div>
+
+            <hr class="divider" />
+
+            <div class="progress-wrap">
+              <div class="progress-bar">
+                <div class="progress-fill" id="cfg-progress-fill" style="width: 0%"></div>
+              </div>
+              <div class="progress-label">
+                <span id="cfg-progress-text">대기 중</span>
+                <span id="cfg-progress-pct">0%</span>
+              </div>
+            </div>
+
+            <div class="actions-row">
+              <button id="btn-flash-config" class="btn btn-primary btn-lg" disabled>
+                기기에 설정 쓰기 (0x0001FE00)
+              </button>
+            </div>
+          </div>
+
+          <!-- Keymap Matrix Card -->
+          <div class="card">
+            <div class="card-header-row">
+              <div>
+                <h2>커스텀 키 할당 (12개 프로필 × 26키)</h2>
+                <p class="muted">물리 키(P01~P26)를 클릭해 논리 키 번호(0=비활성, 1~26)를 지정하세요.</p>
+              </div>
+              <div class="profile-controls">
+                <select id="sel-profile"></select>
+                <button id="btn-reset-profile" class="btn btn-ghost btn-sm">현재 프로필 1:1 초기화</button>
+              </div>
+            </div>
+
+            <div class="k28-board" id="k28-board"></div>
+
+            <div class="key-editor" id="key-editor">
+              <div class="key-editor-info">
+                선택된 물리 키: <strong id="selected-key-label">P01</strong>
+              </div>
+              <div class="key-editor-controls">
+                <label for="sel-logical-key">할당할 논리 키 (0~26):</label>
+                <select id="sel-logical-key"></select>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section class="console-panel">
+      <div class="console-header">
+        <span>통신 로그</span>
+        <button id="btn-clear-log" class="btn btn-ghost btn-sm">지우기</button>
+      </div>
+      <pre id="log-output" class="log-output"></pre>
+    </section>
+  </div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
