@@ -208,11 +208,21 @@ test('K28 512-byte config page binary layout matches SS141_HOST_V40.bin', () => 
   assert.deepEqual(decoded, cfg);
 });
 
-test('determineConfigFlashTarget selects DataFlash vs APROM based on CONFIG0/1', () => {
+test('determineConfigFlashTarget selects DataFlash vs APROM based on CONFIG0/1 and chip', () => {
   const df = determineConfigFlashTarget(0xffffff7e, 0x0001fe00);
   assert.equal(df.cmd, ISP_CMD.UPDATE_DATAFLASH);
 
-  const ap = determineConfigFlashTarget(0xffffff7f, 0xffffffff);
+  // Real K28 MCU: NUC123SD4AN (68KB APROM + fixed 4KB DataFlash at 0x0001F000)
+  const nuc123 = determineConfigFlashTarget(0xffffff7d, 0xffffffff, {
+    name: 'NUC123SD4AN',
+    flashKB: 68,
+  });
+  assert.equal(nuc123.cmd, ISP_CMD.UPDATE_DATAFLASH);
+
+  const ap = determineConfigFlashTarget(0xffffff7f, 0xffffffff, {
+    name: 'NUC126LG4AE',
+    flashKB: 128,
+  });
   assert.equal(ap.cmd, ISP_CMD.UPDATE_APROM);
 });
 

@@ -56,7 +56,7 @@ function updateConnectionUi() {
   if (connected) {
     const info = state.deviceInfo;
     const chipName = info.chip ? info.chip.name : 'Unknown Nuvoton MCU';
-    const target = determineConfigFlashTarget(info.config0, info.config1);
+    const target = determineConfigFlashTarget(info.config0, info.config1, info.chip);
     $('status-text').textContent = `ISP 연결됨 (${chipName})`;
     $('meta-mcu').textContent = chipName;
     $('meta-id').textContent = info.deviceIdHex;
@@ -207,7 +207,11 @@ async function handleFlashConfig() {
     updateConnectionUi();
 
     const page = encodeConfigPage(state.config);
-    const target = determineConfigFlashTarget(state.deviceInfo.config0, state.deviceInfo.config1);
+    const target = determineConfigFlashTarget(
+      state.deviceInfo.config0,
+      state.deviceInfo.config1,
+      state.deviceInfo.chip
+    );
 
     setProgress('cfg', 0, `${target.cmdName} 전송 중...`);
     appendLog(

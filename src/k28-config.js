@@ -205,14 +205,27 @@ export function decodeConfigPage(page) {
 
 /**
  * Determine whether 0x0001FE00 should be flashed via CMD_UPDATE_DATAFLASH or CMD_UPDATE_APROM
- * based on the connected MCU's CONFIG0 / CONFIG1 registers.
+ * based on the connected MCU's CONFIG0 / CONFIG1 registers and chip Flash size.
+ *
+ * Note: NUC123SD4AN (ID 0x00012315, 68KB APROM) has a FIXED 4KB DataFlash at
+ * 0x0001F000..0x0001FFFF even when CFG0 bit0=1 and CFG1=0xFFFFFFFF.
+ *
  * @param {number} config0
  * @param {number} config1
+ * @param {{ name?: string, flashKB?: number } | null} [chip]
  * @returns {{ cmd: number, cmdName: string, startAddress: number }}
  */
-export function determineConfigFlashTarget(config0, config1) {
+export function determineConfigFlashTarget(config0, config1, chip = null) {
   const dataFlashEnabled = (config0 & 0x01) === 0;
-  if (dataFlashEnabled && config1 <= CONFIG_PAGE_ADDR && config1 !== 0xffffffff) {
+  const apromBytes = chip && chip.flashKB ? Math.floor(chip.flashKB * 1024) : 0;
+  const isFixedDataFlashMcu =
+    (chip && typeof chip.name === 'string' && chip.name.toUpperCase().startsWith('NUC123')) ||
+    (apromBytes > 0 && CONFIG_PAGE_ADDR >= apromBytes);
+
+  if (
+    isFixedDataFlashMcu ||
+    (dataFlashEnabled && config1 <= CONFIG_PAGE_ADDR && config1 !== 0xffffffff)
+  ) {
     return {
       cmd: ISP_CMD.UPDATE_DATAFLASH,
       cmdName: 'CMD_UPDATE_DATAFLASH (0xC3)',
